@@ -1,0 +1,74 @@
+# =========================================================
+# SECURITY — TUYỆT ĐỐI KHÔNG ĐẨY KHÓA / TOKEN LÊN GIT
+# =========================================================
+**/secrets/
+*client_secret*.json
+token_*.json
+facebook_config.json
+.env
+.env.*
+
+# =========================================================
+# HEAVY MEDIA, ARCHIVES & BINARIES (tái tạo lại bằng code)
+# =========================================================
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.pcm
+*.ppm
+*.onnx
+*.zip
+*.rar
+*.7z
+
+# Compiled binaries & build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Keep shared reusable SFX library for Snack Trouble (~3.88 MB)
+!Voxel-Studio/Snack-Trouble/sfx/
+!Voxel-Studio/Snack-Trouble/sfx/**
+!Voxel-Studio/Snack-Trouble/sfx/**/*.wav
+
+# =========================================================
+# TEMPORARY OUTPUTS, AUDIO CACHES & PYTHON CACHES
+# =========================================================
+**/temp/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Nấmm Music local audio inputs
+SangTacNhac/j97_lofi_video/audio/
+
+# Voxel-Studio temporary previews & rendered outputs
+Voxel-Studio/tmp_previews/
+Voxel-Studio/Pip-An-Studio/output/
+Voxel-Studio/Goc-Pho-Ky-La/*/voice_clips/
+Voxel-Studio/Snack-Trouble/output/
+Voxel-Studio/Snack-Trouble/episodes/*/voice_clips/
+Voxel-Studio/Snack-Trouble/episodes/*/output/qc*/
+Voxel-Studio/Snack-Trouble/episodes/*/output/*ContactSheet.jpg
+Voxel-Studio/Snack-Trouble/episodes/*/output/preview-sheet.jpg
+Voxel-Studio/Snack-Trouble/episodes/*/output/frame*.jpg
+Voxel-Studio/Snack-Trouble/episodes/*/output/frame*.png

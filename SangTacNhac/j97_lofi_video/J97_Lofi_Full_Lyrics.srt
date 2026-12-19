@@ -1,0 +1,967 @@
+1
+00:00:23,660 --> 00:00:25,890
+Ngày hôm nay trời trong xanh, đẹp như tranh
+
+2
+00:00:25,940 --> 00:00:28,650
+Mình cùng dạo vòng quanh cả thế giới, đừng vội nhanh
+
+3
+00:00:28,700 --> 00:00:30,890
+Một hành trình nhật ký yêu thương đời mình
+
+4
+00:00:30,940 --> 00:00:33,600
+Hát vu vơ về tình đầu em ơi
+
+5
+00:00:34,300 --> 00:00:36,830
+Ngày hôm ấy là cô bé tuổi đôi mươi
+
+6
+00:00:36,880 --> 00:00:39,430
+Vậy mà giờ đã lớn trưởng thành hơn, mặc váy cưới
+
+7
+00:00:39,480 --> 00:00:41,090
+Chẳng điều gì dừng bước em tôi
+
+8
+00:00:41,140 --> 00:00:43,800
+Vì người mãi kiêu sa đẹp tuyệt vời
+
+9
+00:00:44,420 --> 00:00:47,710
+Anh ở vùng quê khu nghèo khó đó
+
+10
+00:00:47,760 --> 00:00:49,750
+Có trăm điều khó
+
+11
+00:00:49,800 --> 00:00:52,810
+Muốn lên thành phố nên phải cố
+
+12
+00:00:52,860 --> 00:00:55,110
+Sao cho bụng anh luôn no
+
+13
+00:00:55,160 --> 00:00:57,080
+Thế rồi gặp em
+
+14
+00:00:57,220 --> 00:01:00,610
+Những vụn vỡ đã lỡ đêm lại nhớ
+
+15
+00:01:00,660 --> 00:01:05,160
+Nằm mơ gọi tên em
+
+16
+00:01:06,800 --> 00:01:11,140
+Thiên lý ơi, em có thể ở lại đây không?
+
+17
+00:01:11,500 --> 00:01:16,020
+Biết chăng ngoài trời mưa giông, nhiều cô đơn lắm em
+
+18
+00:01:17,480 --> 00:01:21,710
+Thiên lý ơi, anh chỉ mong người bình yên thôi
+
+19
+00:01:21,760 --> 00:01:26,980
+Nắm tay ghì chặt đôi môi, rồi ngồi giữa lưng đồi
+
+20
+00:01:49,740 --> 00:01:52,000
+Em yêu ai, em đang yêu thương ai?
+
+21
+00:01:52,220 --> 00:01:54,770
+Hay em đang cô đơn, chờ mai sau cho tương lai?
+
+22
+00:01:54,820 --> 00:01:57,450
+Sao không yêu ngay bây giờ, mang cho anh những ngây thơ?
+
+23
+00:01:57,500 --> 00:01:59,810
+Đêm nay có nằm mơ, bơ vơ như kẻ làm thơ
+
+24
+00:01:59,860 --> 00:02:01,510
+Ngồi một mình để rồi lại ngẩn ngơ
+
+25
+00:02:01,560 --> 00:02:04,480
+Người thì về còn người ở lại, mà lòng thì ngẩn ngơ
+
+26
+00:02:04,530 --> 00:02:07,210
+Bầu trời nào mình từng ngọt ngào, rồi khẽ tay nắm tay
+
+27
+00:02:07,260 --> 00:02:09,840
+Áo em khẽ bay nhẹ lay
+
+28
+00:02:10,440 --> 00:02:13,650
+Anh ở vùng quê khu nghèo khó đó
+
+29
+00:02:13,700 --> 00:02:15,870
+Có trăm điều khó
+
+30
+00:02:15,920 --> 00:02:18,750
+Muốn lên thành phố nên phải cố
+
+31
+00:02:18,800 --> 00:02:21,150
+Sao cho bụng anh luôn no
+
+32
+00:02:21,200 --> 00:02:23,100
+Thế rồi gặp em
+
+33
+00:02:23,200 --> 00:02:26,820
+Những vụn vỡ đã lỡ đêm lại nhớ
+
+34
+00:02:26,980 --> 00:02:31,180
+Nằm mơ gọi tên em
+
+35
+00:02:31,860 --> 00:02:33,290
+Mãi cô đơn mất thôi
+
+36
+00:02:33,340 --> 00:02:37,220
+Thiên lý ơi, em có thể ở lại đây không?
+
+37
+00:02:37,740 --> 00:02:42,540
+Biết chăng ngoài trời mưa giông, nhiều cô đơn lắm em
+
+38
+00:02:43,660 --> 00:02:48,040
+Thiên lý ơi, anh chỉ mong người bình yên thôi
+
+39
+00:02:48,320 --> 00:02:53,060
+Nắm tay ghì chặt đôi môi, rồi ngồi giữa lưng đồi
+
+40
+00:02:56,390 --> 00:02:58,990
+Người là giấc mơ phiêu bồng
+
+41
+00:02:59,040 --> 00:03:02,030
+Lặng lẽ như là gió đông
+
+42
+00:03:02,080 --> 00:03:04,800
+Đêm lạnh song song
+
+43
+00:03:05,520 --> 00:03:10,270
+Giờ trời làm má em thêm hồng
+
+44
+00:03:10,520 --> 00:03:14,530
+Một đời an yên anh thấy nhẹ lòng
+
+45
+00:03:16,700 --> 00:03:20,040
+Trời ngăn tơ duyên chúng ta thành đôi
+
+46
+00:03:29,940 --> 00:03:32,100
+Thiên lý ơi, em có thể ở lại đây không?
+
+47
+00:03:32,180 --> 00:03:33,840
+Biết chăng ngoài trời mưa giông, nhiều cô đơn lắm em
+
+48
+00:03:33,890 --> 00:03:35,190
+Thiên lý ơi, anh chỉ mong người bình yên thôi
+
+49
+00:03:35,240 --> 00:03:39,200
+Nắm tay ghì chặt đôi môi, rồi ngồi giữa lưng đồi
+
+50
+00:04:42,220 --> 00:04:46,220
+Người giờ còn đây không? Thuyền này liệu còn sang sông?
+
+51
+00:04:46,580 --> 00:04:50,290
+Buổi chiều dài mênh mông, lòng người giờ hòa hay đông?
+
+52
+00:04:50,340 --> 00:04:54,230
+Hồng mắt em cả bầu trời đỏ hoen
+
+53
+00:04:54,800 --> 00:04:59,150
+Ta như đứa trẻ ngây thơ, quên đi tháng ngày ngu ngơ...
+
+54
+00:04:59,200 --> 00:05:03,350
+Người là ngàn mây bay, mình là giọt sầu chia tay
+
+55
+00:05:03,400 --> 00:05:07,670
+Người cạn bầu không say, còn mình giãi bày trong đây
+
+56
+00:05:07,720 --> 00:05:13,300
+Này gió ơi! Đừng vội vàng lắng nghe được không?
+
+57
+00:05:16,450 --> 00:05:20,350
+Gió ơi xin đừng lấy em đi
+
+58
+00:05:20,400 --> 00:05:24,650
+Hãy mang em về chốn xuân thì
+
+59
+00:05:24,700 --> 00:05:27,270
+Ngày nào còn bồi hồi tóc xanh
+
+60
+00:05:27,320 --> 00:05:29,470
+Ngày nào còn trò chuyện với anh
+
+61
+00:05:29,520 --> 00:05:33,890
+Em nói em thương anh mà, nói em yêu anh mà
+
+62
+00:05:33,940 --> 00:05:38,010
+Cớ sao ta lại hóa chia xa?
+
+63
+00:05:38,060 --> 00:05:42,280
+Đóa phong lan lặng lẽ mơ màng
+
+64
+00:05:42,640 --> 00:05:44,910
+Nàng dịu dàng tựa đèn phố vinh
+
+65
+00:05:44,960 --> 00:05:47,760
+Đẹp rạng ngời chẳng cần cố xinh...
+
+66
+00:06:17,850 --> 00:06:21,500
+Xa nhau xa nhau, thôi thì nỗi nhớ hà cớ gì người mang?
+
+67
+00:06:22,080 --> 00:06:25,770
+Bên nhau không lâu, như là tờ giấy người thấy này nghìn trang
+
+68
+00:06:25,820 --> 00:06:28,330
+Vậy hãy để màu nắng phiêu du, phiêu du trên đỉnh đầu
+
+69
+00:06:28,380 --> 00:06:30,790
+Và sẽ nói em nghe, em nghe câu chuyện này là...
+
+70
+00:06:30,840 --> 00:06:33,070
+Cả bầu trời vàng, đỏ, tím, xanh xanh...
+
+71
+00:06:33,120 --> 00:06:35,570
+Em luôn tồn tại ở trong trái tim anh
+
+72
+00:06:35,620 --> 00:06:39,600
+Thuở mới niên thời tay nắm tay
+
+73
+00:06:40,070 --> 00:06:43,670
+Cành lá me vàng ôm đắm say
+
+74
+00:06:43,720 --> 00:06:49,420
+Nhẹ nhàng lá rơi, đọng lại vấn vương ven đường
+
+75
+00:06:52,750 --> 00:06:56,490
+Gió ơi xin đừng lấy em đi
+
+76
+00:06:56,540 --> 00:07:00,690
+Hãy mang em về chốn xuân thì
+
+77
+00:07:00,740 --> 00:07:03,330
+Ngày nào còn bồi hồi tóc xanh
+
+78
+00:07:03,380 --> 00:07:05,200
+Ngày nào còn trò chuyện với anh
+
+79
+00:07:05,250 --> 00:07:09,800
+Em nói em thương anh mà, nói em yêu anh mà
+
+80
+00:07:09,850 --> 00:07:13,970
+Cớ sao ta lại hóa chia xa?
+
+81
+00:07:14,020 --> 00:07:18,230
+Đóa phong lan lặng lẽ mơ màng
+
+82
+00:07:18,280 --> 00:07:21,080
+Nàng dịu dàng tựa đèn phố vinh
+
+83
+00:08:34,360 --> 00:08:36,880
+Đẹp rạng ngời chẳng cần cố xinh...
+
+84
+00:09:21,480 --> 00:09:23,870
+Đã có lúc ấm áp đôi tay
+
+85
+00:09:23,920 --> 00:09:28,480
+Cùng nhau nhìn lên trời cao
+
+86
+00:09:29,860 --> 00:09:32,570
+Đến phút cuối em bước ra đi
+
+87
+00:09:32,620 --> 00:09:36,380
+Làm sao để giữ được em
+
+88
+00:09:36,920 --> 00:09:41,150
+Tìm hoài hình bóng lúc ấy, tìm hoài cảm giác bối rối
+
+89
+00:09:41,200 --> 00:09:44,830
+Lòng này anh đã cố nói đừng đi
+
+90
+00:09:44,880 --> 00:09:49,850
+Buổi chiều hôm ấy khuất lối, chìm vào bóng tối nhứt nhói
+
+91
+00:09:49,900 --> 00:09:53,490
+Lệ nhòe hoen mắt chẳng thể ngừng rơi
+
+92
+00:09:53,540 --> 00:09:57,730
+Ở nơi đó em có vui không?
+
+93
+00:09:58,160 --> 00:10:02,040
+Người bên em có giống anh không?
+
+94
+00:10:02,560 --> 00:10:06,380
+Họ có biết những lúc em đau
+
+95
+00:10:07,030 --> 00:10:10,490
+Cần chia sớt với những u sầu
+
+96
+00:10:10,540 --> 00:10:14,890
+Về bên anh gió lộng đồi hoang
+
+97
+00:10:14,940 --> 00:10:19,070
+Ở bên anh yên giấc mơ màng
+
+98
+00:10:19,120 --> 00:10:23,450
+Ngồi đây nghe tiếng lòng thở than
+
+99
+00:10:23,500 --> 00:10:27,910
+Chờ mong ai hơi ấm nhẹ nhàng
+
+100
+00:10:27,960 --> 00:10:32,580
+Dù rằng một giây nữa thôi, ghì chặt bờ môi xiết ôm
+
+101
+00:10:32,800 --> 00:10:36,320
+Đừng vội vàng quên, rời xa anh mãi
+
+102
+00:10:38,940 --> 00:10:45,090
+Xin đừng đi! Anh cần em, nhớ em
+
+103
+00:10:45,140 --> 00:10:53,290
+Lá vàng rơi xuân hạ tới, đông và thu nhớ em!
+
+104
+00:11:13,800 --> 00:11:16,130
+Anh có thể vẽ em thật kiêu sa
+
+105
+00:11:16,180 --> 00:11:18,210
+Nét ngọc ngà trên áo còn thêu hoa
+
+106
+00:11:18,260 --> 00:11:20,130
+Phút chạnh lòng anh cứ tưởng là khi xa
+
+107
+00:11:20,180 --> 00:11:22,190
+Sẽ không buồn với những thứ mình đi qua
+
+108
+00:11:22,240 --> 00:11:24,470
+Em ơi! Thanh xuân này ngắn ngủi
+
+109
+00:11:24,520 --> 00:11:26,450
+Đôi giấy nhỏ làm sao viết thành văn
+
+110
+00:11:26,500 --> 00:11:28,020
+Tơ vò còn vương lại khe núi
+
+111
+00:11:28,070 --> 00:11:30,210
+Ôm cả bầu trời niên thiếu có đành chăng?
+
+112
+00:11:30,260 --> 00:11:32,570
+Em biết không mùa xuân chẳng trọn vẹn
+
+113
+00:11:32,620 --> 00:11:34,410
+Tim lạc đường khi ta chẳng thấy nhau
+
+114
+00:11:34,460 --> 00:11:36,550
+Nhìn trăng kia vàng còn treo trước đầu ngõ
+
+115
+00:11:36,600 --> 00:11:38,710
+Giờ em đi rồi mùa hạ hôm ấy đâu?
+
+116
+00:11:38,760 --> 00:11:41,330
+Anh chẳng ước mình như là cánh chim
+
+117
+00:11:41,380 --> 00:11:43,450
+Bay giữa muôn trùng đất mẹ này bao la
+
+118
+00:11:43,500 --> 00:11:45,010
+Anh muốn được nghe giọng em nói
+
+119
+00:11:45,060 --> 00:11:47,290
+Muốn thấy em cười bình yên chẳng sao cả, nghe anh!
+
+120
+00:11:47,340 --> 00:11:51,650
+Về bên anh nhé em! Cầm tay anh nhé em
+
+121
+00:11:51,700 --> 00:11:55,830
+Cùng bên nhau và sưởi ấm đêm đông buốt giá
+
+122
+00:11:55,880 --> 00:12:00,130
+Lòng anh thương nhớ em, chìm vào trong giấc mơ
+
+123
+00:12:00,180 --> 00:12:03,230
+Để con tim một lần nữa kêu tên
+
+124
+00:12:03,280 --> 00:12:07,390
+Vì đôi lúc anh thấy em giận anh quá nên thôi
+
+125
+00:12:07,440 --> 00:12:11,730
+Hình bóng ấy có thể phai nhòa nhưng chẳng xa xôi
+
+126
+00:12:11,780 --> 00:12:16,190
+Cành phượng vĩ kia đã đâm chồi thay lá đơm bông
+
+127
+00:12:16,240 --> 00:12:20,820
+Thì thôi nhé em cứ ở lại giây phút ta mong
+
+128
+00:12:22,090 --> 00:12:26,130
+Đưa đôi tay nhìn lên trời, hương thơm kia tựa mây ngàn
+
+129
+00:12:26,180 --> 00:12:30,160
+Anh muốn ôm bờ vai này, sao chẳng thấy
+
+130
+00:12:30,740 --> 00:12:35,040
+Chợt bồi hồi vì lòng chưa quên, đoạn đường buồn vội vàng không tên
+
+131
+00:12:39,180 --> 00:12:42,450
+Tiếc nuối ấy cứ thế vẫn mãi khắc sâu trên hàng mi
+
+132
+00:12:42,500 --> 00:12:46,200
+Và rồi nhận ra yêu thương bên nhau dần vỡ nát
+
+133
+00:12:46,740 --> 00:12:51,010
+Giọt lệ anh đã cố giấu bước tiếp để nhìn em bước đi
+
+134
+00:12:51,060 --> 00:12:54,820
+Nơi đó anh nhớ em nhiều
+
+135
+00:12:55,960 --> 00:12:58,480
+Về bên anh gió lộng đồi hoang
+
+136
+00:13:16,180 --> 00:13:20,270
+Ở bên anh yên giấc mơ màng
+
+137
+00:13:20,320 --> 00:13:24,920
+Ngồi đây nghe tiếng lòng thở than
+
+138
+00:13:25,400 --> 00:13:27,920
+Chờ mong ai hơi ấm nhẹ nhàng
+
+139
+00:14:29,360 --> 00:14:34,300
+Nếu có thể, xin em đừng rời xa anh
+
+140
+00:14:35,760 --> 00:14:39,640
+Những ký ức năm nào chẳng lành
+
+141
+00:14:42,240 --> 00:14:47,930
+Nhắm ánh mắt trôi theo cả trời trong xanh
+
+142
+00:14:49,010 --> 00:14:52,140
+Biết kết thúc thôi lòng cũng đành
+
+143
+00:14:53,440 --> 00:14:59,490
+Đâu cần nói, đâu cần dối, đâu cần yêu trên khóe môi
+
+144
+00:14:59,540 --> 00:15:05,890
+Em đi rồi, thôi, anh lẻ loi, từ nay em mất tôi
+
+145
+00:15:05,940 --> 00:15:11,420
+Dù bầu trời này có nắng hay mưa thì anh cũng đau rồi
+
+146
+00:15:12,080 --> 00:15:17,840
+Dù lần này có thắng hay thua thì anh cũng đành thôi
+
+147
+00:15:18,340 --> 00:15:25,190
+Nên đôi ta phải xa nhau mãi, em về bên người ta và xây đắp tương lai
+
+148
+00:15:25,240 --> 00:15:30,620
+Cả một đời chỉ biết yêu em, nhưng giờ đây nhìn anh lắm bi hài
+
+149
+00:15:31,080 --> 00:15:37,600
+Đôi chân anh rụng rơi như lá, mai này đây nhìn em lộng lẫy áo thêu hoa
+
+150
+00:15:38,100 --> 00:15:44,440
+Một nụ cười cứ thế chia xa, xin đừng yêu, đừng thương xót anh mà, baby
+
+151
+00:15:58,040 --> 00:16:02,010
+Yêu nhau bao lâu, hôm nay xa nhau, con tim ai khâu?
+
+152
+00:16:02,060 --> 00:16:07,110
+Sao anh không đau? Khóe mi này lau, bước đi thật mau
+
+153
+00:16:07,160 --> 00:16:12,500
+Trái ngang làm sao, nói ra làm sao, nhớ nhau thì sao này?
+
+154
+00:16:13,360 --> 00:16:16,610
+Đôi khi anh muốn tâm tư, anh thôi tin em rồi chờ mong
+
+155
+00:16:16,660 --> 00:16:19,790
+Đêm khuya thanh vắng, cô đơn bên trong tim anh còn giờ không?
+
+156
+00:16:19,840 --> 00:16:22,990
+Sao em không nói, sau bao lâu xa nhau chẳng chờ trông?
+
+157
+00:16:23,040 --> 00:16:25,830
+Tình yêu trao em có chết vẫn đau lòng
+
+158
+00:16:25,880 --> 00:16:31,990
+Đâu cần nói, đâu cần dối, đâu cần yêu trên khóe môi
+
+159
+00:16:32,040 --> 00:16:38,210
+Em đi rồi, thôi, anh lẻ loi, từ nay em mất tôi
+
+160
+00:16:38,260 --> 00:16:43,740
+Dù bầu trời này có nắng hay mưa thì anh cũng đau rồi
+
+161
+00:16:44,360 --> 00:16:50,040
+Dù lần này có thắng hay thua thì anh cũng đành thôi
+
+162
+00:16:50,560 --> 00:16:57,370
+Nên đôi ta phải xa nhau mãi, em về bên người ta và xây đắp tương lai
+
+163
+00:16:57,420 --> 00:17:02,580
+Cả một đời chỉ biết yêu em, nhưng giờ đây nhìn anh lắm bi hài
+
+164
+00:17:03,220 --> 00:17:08,780
+Đôi chân anh rụng rơi như lá, mai này đây nhìn em lộng lẫy áo thêu hoa
+
+165
+00:17:09,680 --> 00:17:16,240
+Một nụ cười cứ thế chia xa, xin đừng yêu, đừng thương xót anh mà, baby
+
+166
+00:17:19,060 --> 00:17:27,560
+“Tôi nhất định đợi cô, xuân hạ thu đông tới, cô đừng quên tôi nha”
+
+167
+00:17:28,220 --> 00:17:34,080
+Đôi chân anh rụng rơi như lá, mai này đây nhìn em lộng lẫy áo thêu hoa
+
+168
+00:17:34,900 --> 00:17:41,660
+Một nụ cười cứ thế chia xa, xin đừng yêu, đừng thương xót anh mà, baby
+
+169
+00:17:52,630 --> 00:17:59,380
+Dù bầu trời này có nắng hay mưa thì anh cũng đau rồi
+
+170
+00:18:00,190 --> 00:18:08,520
+Dù lần này có thắng hay thua thì anh cũng đành thôi
+
+171
+00:18:43,860 --> 00:18:50,050
+Anh khóc vì mình chẳng còn ở bên
+
+172
+00:18:50,100 --> 00:18:57,270
+Nếu như mà anh có thương, anh có đau, xin em lạnh lùng che giấu
+
+173
+00:18:57,320 --> 00:19:01,520
+Vì sợ ngày mai mất nhau
+
+174
+00:19:02,300 --> 00:19:10,550
+Anh trốn ở đâu? Nép sau lưng một ngày thôi em
+
+175
+00:19:10,600 --> 00:19:15,420
+Mạn phép cho anh lần này
+
+176
+00:19:17,260 --> 00:19:23,060
+Nhớ em rồi chỉ anh thôi
+
+177
+00:19:24,960 --> 00:19:30,720
+Đếm từng phút, từng phút xưa có hai đứa ngồi
+
+178
+00:19:31,500 --> 00:19:37,790
+Kề vai nhau ánh mắt đôi môi, giờ ta không chung lối
+
+179
+00:19:37,840 --> 00:19:45,120
+Em đi rồi sao? Em đi thật sao?
+
+180
+00:19:46,400 --> 00:19:52,120
+Có những ngày cùng men say
+
+181
+00:19:53,820 --> 00:19:59,490
+Uống một chút, một chút sao chẳng ai lấp đầy
+
+182
+00:19:59,540 --> 00:20:06,910
+Ngày không em mưa trắng thôi bay, lòng anh đau biết mấy
+
+183
+00:20:06,960 --> 00:20:14,000
+Em đâu ở đây? Em đâu hề thấy?
+
+184
+00:20:14,600 --> 00:20:21,070
+Anh khóc vì mình chẳng còn ở bên
+
+185
+00:20:21,120 --> 00:20:25,490
+Nếu như mà anh có thương, anh có đau
+
+186
+00:20:25,540 --> 00:20:32,340
+Xin em lạnh lùng che giấu, vì sợ ngày mai mất nhau
+
+187
+00:20:33,100 --> 00:20:41,600
+Anh trốn ở đâu? Nép sau lưng một ngày thôi em
+
+188
+00:20:42,100 --> 00:20:45,880
+Mạn phép cho anh lần này
+
+189
+00:20:48,040 --> 00:20:51,960
+Tại vì anh quá khờ
+
+190
+00:20:52,600 --> 00:20:55,070
+Em đi rồi anh còn thương giờ sao giờ?
+
+191
+00:20:55,120 --> 00:20:58,290
+Anh đâu hề say, đâu hề hay mình xa từ bao giờ
+
+192
+00:20:58,340 --> 00:21:01,910
+Gọi thêm vài chai, chồng thêm vài chai, hàng mi này cay giờ sao giờ?
+
+193
+00:21:01,960 --> 00:21:05,170
+Dù là đã bao lần nói ra ngăn lời làm tổn thương nhau
+
+194
+00:21:05,220 --> 00:21:08,930
+Nhưng đi sâu bên trong tim ai không đau, cố giấu nước mắt rồi gục đầu
+
+195
+00:21:08,980 --> 00:21:12,650
+Em khỏe không? Yên bình không? Anh chỉ mong ta ngừng trông
+
+196
+00:21:12,700 --> 00:21:16,100
+Vì lần này còn điều gì em ơi
+
+197
+00:21:16,760 --> 00:21:23,100
+Anh khóc vì mình chẳng còn ở bên
+
+198
+00:21:23,480 --> 00:21:29,970
+Nếu như mà anh có thương, anh có đau, xin em lạnh lùng che giấu
+
+199
+00:21:30,020 --> 00:21:34,260
+Vì sợ ngày mai mất nhau
+
+200
+00:21:35,020 --> 00:21:43,030
+Anh trốn ở đâu? Nép sau lưng một ngày thôi em
+
+201
+00:21:43,180 --> 00:21:47,920
+Mạn phép cho anh lần này
+
+202
+00:22:17,600 --> 00:22:24,880
+Anh khóc vì mình chẳng còn ở bên
+
+203
+00:22:24,990 --> 00:22:31,950
+Nếu như mà anh có thương, anh có đau, xin em lạnh lùng che giấu
+
+204
+00:22:32,000 --> 00:22:36,000
+Vì sợ ngày mai mất nhau
+
+205
+00:22:36,580 --> 00:22:45,080
+Anh trốn ở đâu? Nép sau lưng một ngày thôi em
+
+206
+00:22:49,140 --> 00:22:54,020
+Mạn phép cho anh lần này
+
+207
+00:23:24,040 --> 00:23:28,690
+Gặp được em là điều may mắn rồi
+
+208
+00:23:28,740 --> 00:23:37,040
+Thôi từ nay về sau mộng mơ riêng mình anh thôi
+
+209
+00:23:38,300 --> 00:23:44,590
+Ngày nào còn tay nắm tay xoa đầu em mỗi tối
+
+210
+00:23:44,640 --> 00:23:52,360
+Lẻ loi thanh xuân thật rồi, thời gian cũng trôi
+
+211
+00:23:54,420 --> 00:23:57,940
+Tạm biệt em mùi hương diên vỹ
+
+212
+00:24:01,300 --> 00:24:07,220
+Mong người ta sẽ luôn ở bên vui buồn đôi khi
+
+213
+00:24:08,400 --> 00:24:11,020
+Ánh mắt ấy lấp lánh hoen bờ mi
+
+214
+00:24:11,840 --> 00:24:14,980
+Vì hôm ấy cố giấu nước mắt, em đừng đi
+
+215
+00:24:15,860 --> 00:24:21,320
+Cơn gió bay theo trời, hẹn ước như sao lại rơi
+
+216
+00:24:24,520 --> 00:24:28,370
+Phố xá mong em ở lại, trái tim em ở lại
+
+217
+00:24:28,420 --> 00:24:32,470
+Chỉ có anh điên dại vẫn chờ em mãi
+
+218
+00:24:32,520 --> 00:24:39,250
+Dù là lòng nhói đau vô cùng, đau vô cùng hỡi em
+
+219
+00:24:39,300 --> 00:24:43,450
+Hãy để cho anh một lần, ở bên em một lần
+
+220
+00:24:43,500 --> 00:24:47,620
+Trái tim anh sẽ là một phần hướng dương
+
+221
+00:24:48,010 --> 00:24:53,980
+Nguyện sẽ dõi theo em, chờ em nơi phía cuối con đường
+
+222
+00:25:08,940 --> 00:25:14,240
+Phải là anh thì em mới thấu cõi lòng
+
+223
+00:25:15,580 --> 00:25:21,660
+Bao giờ anh sẽ thôi khổ đau hay ngừng trông mong
+
+224
+00:25:22,720 --> 00:25:25,480
+Chắc sẽ có đến lúc em thành công
+
+225
+00:25:26,020 --> 00:25:29,300
+Và nhìn thấy váy cưới lấp lánh em phải không?
+
+226
+00:25:30,180 --> 00:25:35,160
+Hẹn em đời sau, câu chuyện mình không tên
+
+227
+00:25:36,720 --> 00:25:40,810
+Phố xá mong em ở lại, trái tim em ở lại
+
+228
+00:25:40,860 --> 00:25:44,650
+Chỉ có anh điên dại vẫn chờ em mãi
+
+229
+00:25:44,700 --> 00:25:51,300
+Dù là lòng nhói đau vô cùng, đau vô cùng hỡi em
+
+230
+00:25:51,940 --> 00:25:55,870
+Hãy để cho anh một lần, ở bên em một lần
+
+231
+00:25:55,920 --> 00:26:00,020
+Trái tim anh sẽ là một phần hướng dương
+
+232
+00:26:00,210 --> 00:26:05,590
+Nguyện sẽ dõi theo em, chờ em nơi phía cuối con đường
+
+233
+00:26:05,640 --> 00:26:09,070
+Anh còn thương em, anh nhớ em mà
+
+234
+00:26:09,120 --> 00:26:12,690
+Anh còn yêu em, anh tiếc thương và
+
+235
+00:26:12,740 --> 00:26:16,230
+Bao ngày bên nhau mà sao đành
+
+236
+00:26:16,280 --> 00:26:20,060
+Vắng em, vắng em, đời này vắng em, vắng em
+
+237
+00:26:22,380 --> 00:26:26,410
+Phố xá mong em ở lại, trái tim em ở lại
+
+238
+00:26:26,460 --> 00:26:30,420
+Chỉ có anh điên dại vẫn chờ em mãi
+
+239
+00:26:30,470 --> 00:26:36,290
+Dù là lòng nhói đau vô cùng, đau vô cùng hỡi em
+
+240
+00:26:38,120 --> 00:26:41,630
+Hãy để cho anh một lần, ở bên em một lần
+
+241
+00:26:41,680 --> 00:26:45,860
+Trái tim anh sẽ là một phần hướng dương
+
+242
+00:26:58,020 --> 00:27:02,340
+Nguyện sẽ dõi theo em, chờ em nơi phía cuối con đường

@@ -1,0 +1,26 @@
+# Large media renders & raw audio (exceeds GitHub 100MB limit)
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.zip
+*.rar
+*.7z
+
+# Temporary build folders
+**/temp/
+j97_lofi_video/audio/
+
+# Python cache & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

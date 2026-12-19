@@ -1,0 +1,562 @@
+{
+  "song": "Vực Thẳm Của Bình Yên",
+  "slug": "05_Vuc_Tham_Cua_Binh_Yen",
+  "duration": 292.72,
+  "match_ratio": 1.0,
+  "lines": [
+    {
+      "text": "Anh khóc vì mình chẳng còn ở bên",
+      "is_chorus": false,
+      "start": 29.94,
+      "end": 36.13,
+      "matched": true
+    },
+    {
+      "text": "Nếu như mà anh có thương, anh có đau, xin em lạnh lùng che giấu",
+      "is_chorus": false,
+      "start": 36.18,
+      "end": 43.35,
+      "matched": true
+    },
+    {
+      "text": "Vì sợ ngày mai mất nhau",
+      "is_chorus": false,
+      "start": 43.4,
+      "end": 47.6,
+      "matched": true
+    },
+    {
+      "text": "Anh trốn ở đâu? Nép sau lưng một ngày thôi em",
+      "is_chorus": false,
+      "start": 48.38,
+      "end": 56.63,
+      "matched": true
+    },
+    {
+      "text": "Mạn phép cho anh lần này",
+      "is_chorus": false,
+      "start": 56.68,
+      "end": 61.5,
+      "matched": true
+    },
+    {
+      "text": "Nhớ em rồi chỉ anh thôi",
+      "is_chorus": false,
+      "start": 63.34,
+      "end": 69.14,
+      "matched": true
+    },
+    {
+      "text": "Đếm từng phút, từng phút xưa có hai đứa ngồi",
+      "is_chorus": false,
+      "start": 71.04,
+      "end": 76.8,
+      "matched": true
+    },
+    {
+      "text": "Kề vai nhau ánh mắt đôi môi, giờ ta không chung lối",
+      "is_chorus": false,
+      "start": 77.58,
+      "end": 83.87,
+      "matched": true
+    },
+    {
+      "text": "Em đi rồi sao? Em đi thật sao?",
+      "is_chorus": false,
+      "start": 83.92,
+      "end": 91.2,
+      "matched": true
+    },
+    {
+      "text": "Có những ngày cùng men say",
+      "is_chorus": false,
+      "start": 92.48,
+      "end": 98.2,
+      "matched": true
+    },
+    {
+      "text": "Uống một chút, một chút sao chẳng ai lấp đầy",
+      "is_chorus": false,
+      "start": 99.9,
+      "end": 105.57,
+      "matched": true
+    },
+    {
+      "text": "Ngày không em mưa trắng thôi bay, lòng anh đau biết mấy",
+      "is_chorus": false,
+      "start": 105.62,
+      "end": 112.99,
+      "matched": true
+    },
+    {
+      "text": "Em đâu ở đây? Em đâu hề thấy?",
+      "is_chorus": false,
+      "start": 113.04,
+      "end": 120.08,
+      "matched": true
+    },
+    {
+      "text": "Anh khóc vì mình chẳng còn ở bên",
+      "is_chorus": true,
+      "start": 120.68,
+      "end": 127.15,
+      "matched": true
+    },
+    {
+      "text": "Nếu như mà anh có thương, anh có đau",
+      "is_chorus": true,
+      "start": 127.2,
+      "end": 131.57,
+      "matched": true
+    },
+    {
+      "text": "Xin em lạnh lùng che giấu, vì sợ ngày mai mất nhau",
+      "is_chorus": true,
+      "start": 131.62,
+      "end": 138.42,
+      "matched": true
+    },
+    {
+      "text": "Anh trốn ở đâu? Nép sau lưng một ngày thôi em",
+      "is_chorus": true,
+      "start": 139.18,
+      "end": 147.68,
+      "matched": true
+    },
+    {
+      "text": "Mạn phép cho anh lần này",
+      "is_chorus": true,
+      "start": 148.18,
+      "end": 151.96,
+      "matched": true
+    },
+    {
+      "text": "Tại vì anh quá khờ",
+      "is_chorus": false,
+      "start": 154.12,
+      "end": 158.04,
+      "matched": true
+    },
+    {
+      "text": "Em đi rồi anh còn thương giờ sao giờ?",
+      "is_chorus": false,
+      "start": 158.68,
+      "end": 161.15,
+      "matched": true
+    },
+    {
+      "text": "Anh đâu hề say, đâu hề hay mình xa từ bao giờ",
+      "is_chorus": false,
+      "start": 161.2,
+      "end": 164.37,
+      "matched": true
+    },
+    {
+      "text": "Gọi thêm vài chai, chồng thêm vài chai, hàng mi này cay giờ sao giờ?",
+      "is_chorus": false,
+      "start": 164.42,
+      "end": 167.99,
+      "matched": true
+    },
+    {
+      "text": "Dù là đã bao lần nói ra ngăn lời làm tổn thương nhau",
+      "is_chorus": false,
+      "start": 168.04,
+      "end": 171.25,
+      "matched": true
+    },
+    {
+      "text": "Nhưng đi sâu bên trong tim ai không đau, cố giấu nước mắt rồi gục đầu",
+      "is_chorus": false,
+      "start": 171.3,
+      "end": 175.01,
+      "matched": true
+    },
+    {
+      "text": "Em khỏe không? Yên bình không? Anh chỉ mong ta ngừng trông",
+      "is_chorus": false,
+      "start": 175.06,
+      "end": 178.73,
+      "matched": true
+    },
+    {
+      "text": "Vì lần này còn điều gì em ơi",
+      "is_chorus": false,
+      "start": 178.78,
+      "end": 182.18,
+      "matched": true
+    },
+    {
+      "text": "Anh khóc vì mình chẳng còn ở bên",
+      "is_chorus": true,
+      "start": 182.84,
+      "end": 189.18,
+      "matched": true
+    },
+    {
+      "text": "Nếu như mà anh có thương, anh có đau, xin em lạnh lùng che giấu",
+      "is_chorus": true,
+      "start": 189.56,
+      "end": 196.05,
+      "matched": true
+    },
+    {
+      "text": "Vì sợ ngày mai mất nhau",
+      "is_chorus": true,
+      "start": 196.1,
+      "end": 200.34,
+      "matched": true
+    },
+    {
+      "text": "Anh trốn ở đâu? Nép sau lưng một ngày thôi em",
+      "is_chorus": true,
+      "start": 201.1,
+      "end": 209.11,
+      "matched": true
+    },
+    {
+      "text": "Mạn phép cho anh lần này",
+      "is_chorus": true,
+      "start": 209.26,
+      "end": 214.0,
+      "matched": true
+    },
+    {
+      "text": "Anh khóc vì mình chẳng còn ở bên",
+      "is_chorus": true,
+      "start": 243.68,
+      "end": 250.96,
+      "matched": true
+    },
+    {
+      "text": "Nếu như mà anh có thương, anh có đau, xin em lạnh lùng che giấu",
+      "is_chorus": true,
+      "start": 251.07,
+      "end": 258.03,
+      "matched": true
+    },
+    {
+      "text": "Vì sợ ngày mai mất nhau",
+      "is_chorus": true,
+      "start": 258.08,
+      "end": 262.08,
+      "matched": true
+    },
+    {
+      "text": "Anh trốn ở đâu? Nép sau lưng một ngày thôi em",
+      "is_chorus": true,
+      "start": 262.66,
+      "end": 271.16,
+      "matched": true
+    },
+    {
+      "text": "Mạn phép cho anh lần này",
+      "is_chorus": true,
+      "start": 275.22,
+      "end": 280.1,
+      "matched": true
+    }
+  ],
+  "whisper_segments": [
+    {
+      "start": 28.56,
+      "end": 29.98,
+      "text": "Một ngày sau, anh có thích mọi người"
+    },
+    {
+      "start": 29.98,
+      "end": 36.18,
+      "text": "Anh khóc, vì mình chứ còn ở bên"
+    },
+    {
+      "start": 36.18,
+      "end": 40.74,
+      "text": "Nếu như mà anh có thương, anh có đau"
+    },
+    {
+      "start": 40.74,
+      "end": 43.4,
+      "text": "Xin em lạnh lùng che dấu"
+    },
+    {
+      "start": 43.4,
+      "end": 47.42,
+      "text": "Vì sợ ngày mai mất nhau"
+    },
+    {
+      "start": 48.38,
+      "end": 56.68,
+      "text": "Anh chút ở đâu, nếp sau lưng một ngày thôi em"
+    },
+    {
+      "start": 56.68,
+      "end": 61.32,
+      "text": "Bạn phép cho anh anh đây"
+    },
+    {
+      "start": 63.34,
+      "end": 68.96,
+      "text": "Nhớ em rồi, chỉ anh thôi"
+    },
+    {
+      "start": 70.54,
+      "end": 73.66,
+      "text": "Nhưng từng phút, từng phút"
+    },
+    {
+      "start": 73.66,
+      "end": 76.62,
+      "text": "Sựa có hai đứa mồi"
+    },
+    {
+      "start": 77.68,
+      "end": 81.0,
+      "text": "Kể vai nhau anh mắt đôi môi"
+    },
+    {
+      "start": 81.0,
+      "end": 83.92,
+      "text": "Giờ ta không trung lối"
+    },
+    {
+      "start": 83.92,
+      "end": 91.02,
+      "text": "Em đi rồi sao, em đi thật sao"
+    },
+    {
+      "start": 92.48,
+      "end": 98.02,
+      "text": "Có những ngày, cùng em say"
+    },
+    {
+      "start": 99.9,
+      "end": 103.56,
+      "text": "Buông một chút, một chút sao"
+    },
+    {
+      "start": 103.56,
+      "end": 105.62,
+      "text": "Chẳng ai lập đây"
+    },
+    {
+      "start": 105.62,
+      "end": 109.92,
+      "text": "Ngày không em bưa chẳng thôi bay"
+    },
+    {
+      "start": 109.92,
+      "end": 113.04,
+      "text": "Lòng, anh đâu biết mấy"
+    },
+    {
+      "start": 113.04,
+      "end": 115.26,
+      "text": "Em đâu ở đây"
+    },
+    {
+      "start": 116.74,
+      "end": 119.9,
+      "text": "Em đâu hết thấy"
+    },
+    {
+      "start": 120.68,
+      "end": 127.2,
+      "text": "Anh khóc, vì mình chẳng còn ở bên"
+    },
+    {
+      "start": 127.2,
+      "end": 131.62,
+      "text": "Nếu như mà anh có thương, anh có đau"
+    },
+    {
+      "start": 131.62,
+      "end": 134.36,
+      "text": "Xin em lạnh lòng che dâu"
+    },
+    {
+      "start": 134.36,
+      "end": 138.24,
+      "text": "Vì sợ ngày mai mất nhau"
+    },
+    {
+      "start": 139.18,
+      "end": 141.88,
+      "text": "Anh chút nào đâu"
+    },
+    {
+      "start": 142.74,
+      "end": 145.52,
+      "text": "Nếu sau lưng một ngày"
+    },
+    {
+      "start": 146.24,
+      "end": 150.28,
+      "text": "Thôi em, mặt phép cho anh"
+    },
+    {
+      "start": 150.28,
+      "end": 151.78,
+      "text": "Anh này"
+    },
+    {
+      "start": 154.24,
+      "end": 157.86,
+      "text": "Tại vì anh quá khớ"
+    },
+    {
+      "start": 157.86,
+      "end": 160.74,
+      "text": "Anh em đi rồi anh còn thương giờ sao"
+    },
+    {
+      "start": 160.74,
+      "end": 162.56,
+      "text": "Dạ, anh đâu hay say"
+    },
+    {
+      "start": 162.56,
+      "end": 164.42,
+      "text": "Đâu hay anh mình xa thật tạo"
+    },
+    {
+      "start": 164.42,
+      "end": 166.68,
+      "text": "Rồi thêm và trai chung thêm và trai"
+    },
+    {
+      "start": 166.68,
+      "end": 168.28,
+      "text": "Mình đã cay giờ sao giờ"
+    },
+    {
+      "start": 168.28,
+      "end": 169.8,
+      "text": "Rồi đã bao giờ tối dàng"
+    },
+    {
+      "start": 169.8,
+      "end": 171.3,
+      "text": "Vần lời hẳn tôn thương nhau"
+    },
+    {
+      "start": 171.3,
+      "end": 172.98,
+      "text": "Nhưng đi sau bên trong tim ai"
+    },
+    {
+      "start": 172.98,
+      "end": 175.06,
+      "text": "Không đâu có dấu được bao xôi cuộc đau"
+    },
+    {
+      "start": 175.06,
+      "end": 177.0,
+      "text": "Em khuyết không, nghe mình không"
+    },
+    {
+      "start": 177.0,
+      "end": 178.78,
+      "text": "Hành chỉ mong tàn trong"
+    },
+    {
+      "start": 178.78,
+      "end": 182.0,
+      "text": "Vì lần này còn điều gì em ơi"
+    },
+    {
+      "start": 182.92,
+      "end": 183.96,
+      "text": "Anh khóc"
+    },
+    {
+      "start": 185.1,
+      "end": 189.0,
+      "text": "Vì mình chẳng có ở bên"
+    },
+    {
+      "start": 189.56,
+      "end": 191.62,
+      "text": "Nếu như mà anh có thương"
+    },
+    {
+      "start": 192.32,
+      "end": 193.4,
+      "text": "Anh có đau"
+    },
+    {
+      "start": 193.4,
+      "end": 196.1,
+      "text": "Xin em lạnh luôn chết râu"
+    },
+    {
+      "start": 196.1,
+      "end": 200.16,
+      "text": "Vì xưa ngày mai mất nhau"
+    },
+    {
+      "start": 201.1,
+      "end": 203.74,
+      "text": "Anh trốn là đâu"
+    },
+    {
+      "start": 203.74,
+      "end": 208.28,
+      "text": "Nhiếp sau lưng một ngày thôi"
+    },
+    {
+      "start": 208.28,
+      "end": 213.82,
+      "text": "Yết mặt phép cho anh lần nay"
+    },
+    {
+      "start": 237.24,
+      "end": 238.54,
+      "text": "Woah..."
+    },
+    {
+      "start": 243.68,
+      "end": 250.78,
+      "text": "Anh khâu vì mình chẳng có ở biết"
+    },
+    {
+      "start": 251.34,
+      "end": 253.52,
+      "text": "Nếu như mà anh có thường"
+    },
+    {
+      "start": 254.1,
+      "end": 255.26,
+      "text": "Anh có đau"
+    },
+    {
+      "start": 255.26,
+      "end": 258.08,
+      "text": "Xin em anh lùng chế gió"
+    },
+    {
+      "start": 258.08,
+      "end": 261.9,
+      "text": "Vì giờ ngày mai bất nhau"
+    },
+    {
+      "start": 262.66,
+      "end": 265.52,
+      "text": "Anh trốn là đâu"
+    },
+    {
+      "start": 266.26,
+      "end": 271.88,
+      "text": "Nếp sau lưng một ngày thôi em"
+    },
+    {
+      "start": 275.26,
+      "end": 279.92,
+      "text": "Mạn phép cho anh lần này"
+    },
+    {
+      "start": 291.3,
+      "end": 292.7,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ]
+}

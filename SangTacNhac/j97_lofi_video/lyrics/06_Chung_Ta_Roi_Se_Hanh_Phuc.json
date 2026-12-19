@@ -1,0 +1,472 @@
+{
+  "song": "Chúng Ta Rồi Sẽ Hạnh Phúc",
+  "slug": "06_Chung_Ta_Roi_Se_Hanh_Phuc",
+  "duration": 256.16,
+  "match_ratio": 1.0,
+  "lines": [
+    {
+      "text": "Gặp được em là điều may mắn rồi",
+      "is_chorus": false,
+      "start": 17.4,
+      "end": 22.05,
+      "matched": true
+    },
+    {
+      "text": "Thôi từ nay về sau mộng mơ riêng mình anh thôi",
+      "is_chorus": false,
+      "start": 22.1,
+      "end": 30.4,
+      "matched": true
+    },
+    {
+      "text": "Ngày nào còn tay nắm tay xoa đầu em mỗi tối",
+      "is_chorus": false,
+      "start": 31.66,
+      "end": 37.95,
+      "matched": true
+    },
+    {
+      "text": "Lẻ loi thanh xuân thật rồi, thời gian cũng trôi",
+      "is_chorus": false,
+      "start": 38.0,
+      "end": 45.72,
+      "matched": true
+    },
+    {
+      "text": "Tạm biệt em mùi hương diên vỹ",
+      "is_chorus": false,
+      "start": 47.78,
+      "end": 51.3,
+      "matched": true
+    },
+    {
+      "text": "Mong người ta sẽ luôn ở bên vui buồn đôi khi",
+      "is_chorus": false,
+      "start": 54.66,
+      "end": 60.58,
+      "matched": true
+    },
+    {
+      "text": "Ánh mắt ấy lấp lánh hoen bờ mi",
+      "is_chorus": false,
+      "start": 61.76,
+      "end": 64.38,
+      "matched": true
+    },
+    {
+      "text": "Vì hôm ấy cố giấu nước mắt, em đừng đi",
+      "is_chorus": false,
+      "start": 65.2,
+      "end": 68.34,
+      "matched": true
+    },
+    {
+      "text": "Cơn gió bay theo trời, hẹn ước như sao lại rơi",
+      "is_chorus": false,
+      "start": 69.22,
+      "end": 74.68,
+      "matched": true
+    },
+    {
+      "text": "Phố xá mong em ở lại, trái tim em ở lại",
+      "is_chorus": true,
+      "start": 77.88,
+      "end": 81.73,
+      "matched": true
+    },
+    {
+      "text": "Chỉ có anh điên dại vẫn chờ em mãi",
+      "is_chorus": true,
+      "start": 81.78,
+      "end": 85.83,
+      "matched": true
+    },
+    {
+      "text": "Dù là lòng nhói đau vô cùng, đau vô cùng hỡi em",
+      "is_chorus": true,
+      "start": 85.88,
+      "end": 92.61,
+      "matched": true
+    },
+    {
+      "text": "Hãy để cho anh một lần, ở bên em một lần",
+      "is_chorus": true,
+      "start": 92.66,
+      "end": 96.81,
+      "matched": true
+    },
+    {
+      "text": "Trái tim anh sẽ là một phần hướng dương",
+      "is_chorus": true,
+      "start": 96.86,
+      "end": 100.98,
+      "matched": true
+    },
+    {
+      "text": "Nguyện sẽ dõi theo em, chờ em nơi phía cuối con đường",
+      "is_chorus": true,
+      "start": 101.37,
+      "end": 107.34,
+      "matched": true
+    },
+    {
+      "text": "Phải là anh thì em mới thấu cõi lòng",
+      "is_chorus": false,
+      "start": 122.3,
+      "end": 127.6,
+      "matched": true
+    },
+    {
+      "text": "Bao giờ anh sẽ thôi khổ đau hay ngừng trông mong",
+      "is_chorus": false,
+      "start": 128.94,
+      "end": 135.02,
+      "matched": true
+    },
+    {
+      "text": "Chắc sẽ có đến lúc em thành công",
+      "is_chorus": false,
+      "start": 136.08,
+      "end": 138.84,
+      "matched": true
+    },
+    {
+      "text": "Và nhìn thấy váy cưới lấp lánh em phải không?",
+      "is_chorus": false,
+      "start": 139.38,
+      "end": 142.66,
+      "matched": true
+    },
+    {
+      "text": "Hẹn em đời sau, câu chuyện mình không tên",
+      "is_chorus": false,
+      "start": 143.54,
+      "end": 148.52,
+      "matched": true
+    },
+    {
+      "text": "Phố xá mong em ở lại, trái tim em ở lại",
+      "is_chorus": true,
+      "start": 150.08,
+      "end": 154.17,
+      "matched": true
+    },
+    {
+      "text": "Chỉ có anh điên dại vẫn chờ em mãi",
+      "is_chorus": true,
+      "start": 154.22,
+      "end": 158.01,
+      "matched": true
+    },
+    {
+      "text": "Dù là lòng nhói đau vô cùng, đau vô cùng hỡi em",
+      "is_chorus": true,
+      "start": 158.06,
+      "end": 164.66,
+      "matched": true
+    },
+    {
+      "text": "Hãy để cho anh một lần, ở bên em một lần",
+      "is_chorus": true,
+      "start": 165.3,
+      "end": 169.23,
+      "matched": true
+    },
+    {
+      "text": "Trái tim anh sẽ là một phần hướng dương",
+      "is_chorus": true,
+      "start": 169.28,
+      "end": 173.38,
+      "matched": true
+    },
+    {
+      "text": "Nguyện sẽ dõi theo em, chờ em nơi phía cuối con đường",
+      "is_chorus": true,
+      "start": 173.57,
+      "end": 178.95,
+      "matched": true
+    },
+    {
+      "text": "Anh còn thương em, anh nhớ em mà",
+      "is_chorus": false,
+      "start": 179.0,
+      "end": 182.43,
+      "matched": true
+    },
+    {
+      "text": "Anh còn yêu em, anh tiếc thương và",
+      "is_chorus": false,
+      "start": 182.48,
+      "end": 186.05,
+      "matched": true
+    },
+    {
+      "text": "Bao ngày bên nhau mà sao đành",
+      "is_chorus": false,
+      "start": 186.1,
+      "end": 189.59,
+      "matched": true
+    },
+    {
+      "text": "Vắng em, vắng em, đời này vắng em, vắng em",
+      "is_chorus": false,
+      "start": 189.64,
+      "end": 193.42,
+      "matched": true
+    },
+    {
+      "text": "Phố xá mong em ở lại, trái tim em ở lại",
+      "is_chorus": true,
+      "start": 195.74,
+      "end": 199.77,
+      "matched": true
+    },
+    {
+      "text": "Chỉ có anh điên dại vẫn chờ em mãi",
+      "is_chorus": true,
+      "start": 199.82,
+      "end": 203.78,
+      "matched": true
+    },
+    {
+      "text": "Dù là lòng nhói đau vô cùng, đau vô cùng hỡi em",
+      "is_chorus": true,
+      "start": 203.83,
+      "end": 209.65,
+      "matched": true
+    },
+    {
+      "text": "Hãy để cho anh một lần, ở bên em một lần",
+      "is_chorus": true,
+      "start": 211.48,
+      "end": 214.99,
+      "matched": true
+    },
+    {
+      "text": "Trái tim anh sẽ là một phần hướng dương",
+      "is_chorus": true,
+      "start": 215.04,
+      "end": 219.22,
+      "matched": true
+    },
+    {
+      "text": "Nguyện sẽ dõi theo em, chờ em nơi phía cuối con đường",
+      "is_chorus": true,
+      "start": 231.38,
+      "end": 235.7,
+      "matched": true
+    }
+  ],
+  "whisper_segments": [
+    {
+      "start": 17.4,
+      "end": 28.22,
+      "text": "Gặp được em là điều may mắn rồi Thôi từ nay về sau mộng mơ riêng mình"
+    },
+    {
+      "start": 28.22,
+      "end": 34.02,
+      "text": "Anh thôi, ngày nào còn tay nắm tay"
+    },
+    {
+      "start": 34.02,
+      "end": 38.0,
+      "text": "Xoá đồ em mỗi tối"
+    },
+    {
+      "start": 38.0,
+      "end": 41.42,
+      "text": "Lé loay thành xuân thật rồi"
+    },
+    {
+      "start": 41.42,
+      "end": 45.54,
+      "text": "Thời gian cũng trôi"
+    },
+    {
+      "start": 47.78,
+      "end": 50.84,
+      "text": "Tạm biệt em mùi hương diễn vi"
+    },
+    {
+      "start": 54.66,
+      "end": 60.4,
+      "text": "Một người ta sẽ luôn bờ bên vui buồn đôi khi"
+    },
+    {
+      "start": 61.76,
+      "end": 64.2,
+      "text": "Đánh mắt ấy lắp lánh hoen bờ mi"
+    },
+    {
+      "start": 65.2,
+      "end": 68.16,
+      "text": "Vì hầu mấy cô dấu nước mắt em đừng đi"
+    },
+    {
+      "start": 69.22,
+      "end": 74.5,
+      "text": "Cơn gió bay theo trời, hẹn bước như sao lại rơi"
+    },
+    {
+      "start": 77.7,
+      "end": 81.78,
+      "text": "Vô sá mong em ở lại, trái tim em ở lại"
+    },
+    {
+      "start": 81.78,
+      "end": 85.88,
+      "text": "Chỉ có anh biên dạy, vẫn chờ em mãi"
+    },
+    {
+      "start": 85.88,
+      "end": 92.66,
+      "text": "Dù là lòng nhói đau vô cùng, đau vô cùng hơi em"
+    },
+    {
+      "start": 92.66,
+      "end": 96.86,
+      "text": "Hay để cho anh một lần, ở bên em một lần"
+    },
+    {
+      "start": 96.86,
+      "end": 100.8,
+      "text": "Trái tim anh sẽ là một phần hương dương"
+    },
+    {
+      "start": 100.8,
+      "end": 107.16,
+      "text": "Người sẽ rõi theo em, trở em nơi phía cuối con đường"
+    },
+    {
+      "start": 122.1,
+      "end": 127.42,
+      "text": "Vậy là anh thì em mới thấu có ai lòng"
+    },
+    {
+      "start": 128.94,
+      "end": 134.84,
+      "text": "Bao giờ anh sẽ thôi khu đau hình trong mong"
+    },
+    {
+      "start": 136.08,
+      "end": 138.66,
+      "text": "Chắc sẽ có đến lúc em thành công"
+    },
+    {
+      "start": 139.38,
+      "end": 142.48,
+      "text": "Và nhìn thấy với cưới lấp lãnh em phải khớ"
+    },
+    {
+      "start": 143.54,
+      "end": 148.34,
+      "text": "Hẹn em đời sau câu chuyện mình không tê"
+    },
+    {
+      "start": 150.08,
+      "end": 154.22,
+      "text": "Phút xa mong em ở đây, trái tim em ở đây"
+    },
+    {
+      "start": 154.22,
+      "end": 158.3,
+      "text": "Chỉ có anh điên dạy vẫn chờ em mãi"
+    },
+    {
+      "start": 158.3,
+      "end": 164.48,
+      "text": "Xù là lòng nhói đau vô cùng, đau vô cùng hỡi em"
+    },
+    {
+      "start": 165.3,
+      "end": 169.28,
+      "text": "Hay để cho anh một lần, ờ về đây một lần"
+    },
+    {
+      "start": 169.28,
+      "end": 173.2,
+      "text": "Trái tim anh sẽ là một phần hướng dương"
+    },
+    {
+      "start": 173.72,
+      "end": 179.0,
+      "text": "Ngườia xe dối theo em, chờ em nơi viết cuối con đường"
+    },
+    {
+      "start": 179.0,
+      "end": 182.48,
+      "text": "Anh còn thương em, anh nhớ em mà"
+    },
+    {
+      "start": 182.48,
+      "end": 186.1,
+      "text": "Anh còn yêu em anh tiếc thương và"
+    },
+    {
+      "start": 186.1,
+      "end": 189.64,
+      "text": "Bao người bên nhau mà sao đành"
+    },
+    {
+      "start": 189.64,
+      "end": 193.24,
+      "text": "Vâng em vâng em đời này vâng em vâng em"
+    },
+    {
+      "start": 195.74,
+      "end": 197.84,
+      "text": "Phút xa mong em ở lại"
+    },
+    {
+      "start": 197.84,
+      "end": 199.82,
+      "text": "Trái tim em ở lại"
+    },
+    {
+      "start": 199.82,
+      "end": 203.96,
+      "text": "Chỉ có anh điên dại vẫn chờ em mãi"
+    },
+    {
+      "start": 203.96,
+      "end": 206.16,
+      "text": "Sù là lòng nhói đau vô cùng"
+    },
+    {
+      "start": 206.16,
+      "end": 208.96,
+      "text": "Đau vô cùng hỡi"
+    },
+    {
+      "start": 208.96,
+      "end": 210.96,
+      "text": "Yeah, yeah, yeah"
+    },
+    {
+      "start": 211.48,
+      "end": 215.04,
+      "text": "Hãy để cho anh một lần, ơ về em một lần"
+    },
+    {
+      "start": 215.04,
+      "end": 219.04,
+      "text": "Trái tim anh sẽ là một phần hướng dương"
+    },
+    {
+      "start": 219.04,
+      "end": 225.3,
+      "text": "Nguyện xe giói theo em, chờ em nơi phía cuối con đường"
+    },
+    {
+      "start": 232.14,
+      "end": 238.7,
+      "text": "Chờ em nơi phía cuối con đường"
+    },
+    {
+      "start": 255.3,
+      "end": 255.98,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ]
+}

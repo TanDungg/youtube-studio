@@ -1,0 +1,64 @@
+# =========================================================
+# SECURITY — TUYỆT ĐỐI KHÔNG ĐẨY KHÓA / TOKEN LÊN GIT
+# =========================================================
+secrets/
+*client_secret*.json
+token_*.json
+facebook_config.json
+.env
+.env.*
+
+# =========================================================
+# RENDERED MEDIA & LARGE BINARIES (tái tạo lại bằng code)
+# =========================================================
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.pcm
+*.ppm
+*.onnx
+
+# Compiled binaries & build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Temporary outputs & raw test clips
+tmp_previews/
+Pip-An-Studio/output/
+Goc-Pho-Ky-La/*/voice_clips/
+Snack-Trouble/output/
+Snack-Trouble/episodes/*/voice_clips/
+Snack-Trouble/episodes/*/output/qc*/
+Snack-Trouble/episodes/*/output/*ContactSheet.jpg
+Snack-Trouble/episodes/*/output/preview-sheet.jpg
+Snack-Trouble/episodes/*/output/frame*.jpg
+Snack-Trouble/episodes/*/output/frame*.png
+
+# Keep shared reusable SFX library for Snack Trouble (3.88 MB)
+!Snack-Trouble/sfx/
+!Snack-Trouble/sfx/**
+!Snack-Trouble/sfx/**/*.wav

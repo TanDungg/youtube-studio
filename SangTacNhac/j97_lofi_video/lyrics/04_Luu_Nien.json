@@ -1,0 +1,519 @@
+{
+  "song": "Lưu Niên",
+  "slug": "04_Luu_Nien",
+  "duration": 266.2,
+  "match_ratio": 1.0,
+  "lines": [
+    {
+      "text": "Nếu có thể, xin em đừng rời xa anh",
+      "is_chorus": false,
+      "start": 41.64,
+      "end": 46.58,
+      "matched": true
+    },
+    {
+      "text": "Những ký ức năm nào chẳng lành",
+      "is_chorus": false,
+      "start": 48.04,
+      "end": 51.92,
+      "matched": true
+    },
+    {
+      "text": "Nhắm ánh mắt trôi theo cả trời trong xanh",
+      "is_chorus": false,
+      "start": 54.52,
+      "end": 60.21,
+      "matched": true
+    },
+    {
+      "text": "Biết kết thúc thôi lòng cũng đành",
+      "is_chorus": false,
+      "start": 61.29,
+      "end": 64.42,
+      "matched": true
+    },
+    {
+      "text": "Đâu cần nói, đâu cần dối, đâu cần yêu trên khóe môi",
+      "is_chorus": false,
+      "start": 65.72,
+      "end": 71.77,
+      "matched": true
+    },
+    {
+      "text": "Em đi rồi, thôi, anh lẻ loi, từ nay em mất tôi",
+      "is_chorus": false,
+      "start": 71.82,
+      "end": 78.17,
+      "matched": true
+    },
+    {
+      "text": "Dù bầu trời này có nắng hay mưa thì anh cũng đau rồi",
+      "is_chorus": false,
+      "start": 78.22,
+      "end": 83.7,
+      "matched": true
+    },
+    {
+      "text": "Dù lần này có thắng hay thua thì anh cũng đành thôi",
+      "is_chorus": false,
+      "start": 84.36,
+      "end": 90.12,
+      "matched": true
+    },
+    {
+      "text": "Nên đôi ta phải xa nhau mãi, em về bên người ta và xây đắp tương lai",
+      "is_chorus": true,
+      "start": 90.62,
+      "end": 97.47,
+      "matched": true
+    },
+    {
+      "text": "Cả một đời chỉ biết yêu em, nhưng giờ đây nhìn anh lắm bi hài",
+      "is_chorus": true,
+      "start": 97.52,
+      "end": 102.9,
+      "matched": true
+    },
+    {
+      "text": "Đôi chân anh rụng rơi như lá, mai này đây nhìn em lộng lẫy áo thêu hoa",
+      "is_chorus": true,
+      "start": 103.36,
+      "end": 109.88,
+      "matched": true
+    },
+    {
+      "text": "Một nụ cười cứ thế chia xa, xin đừng yêu, đừng thương xót anh mà, baby",
+      "is_chorus": true,
+      "start": 110.38,
+      "end": 116.72,
+      "matched": true
+    },
+    {
+      "text": "Yêu nhau bao lâu, hôm nay xa nhau, con tim ai khâu?",
+      "is_chorus": false,
+      "start": 130.32,
+      "end": 134.29,
+      "matched": true
+    },
+    {
+      "text": "Sao anh không đau? Khóe mi này lau, bước đi thật mau",
+      "is_chorus": false,
+      "start": 134.34,
+      "end": 139.39,
+      "matched": true
+    },
+    {
+      "text": "Trái ngang làm sao, nói ra làm sao, nhớ nhau thì sao này?",
+      "is_chorus": false,
+      "start": 139.44,
+      "end": 144.78,
+      "matched": true
+    },
+    {
+      "text": "Đôi khi anh muốn tâm tư, anh thôi tin em rồi chờ mong",
+      "is_chorus": false,
+      "start": 145.64,
+      "end": 148.89,
+      "matched": true
+    },
+    {
+      "text": "Đêm khuya thanh vắng, cô đơn bên trong tim anh còn giờ không?",
+      "is_chorus": false,
+      "start": 148.94,
+      "end": 152.07,
+      "matched": true
+    },
+    {
+      "text": "Sao em không nói, sau bao lâu xa nhau chẳng chờ trông?",
+      "is_chorus": false,
+      "start": 152.12,
+      "end": 155.27,
+      "matched": true
+    },
+    {
+      "text": "Tình yêu trao em có chết vẫn đau lòng",
+      "is_chorus": false,
+      "start": 155.32,
+      "end": 158.11,
+      "matched": true
+    },
+    {
+      "text": "Đâu cần nói, đâu cần dối, đâu cần yêu trên khóe môi",
+      "is_chorus": false,
+      "start": 158.16,
+      "end": 164.27,
+      "matched": true
+    },
+    {
+      "text": "Em đi rồi, thôi, anh lẻ loi, từ nay em mất tôi",
+      "is_chorus": false,
+      "start": 164.32,
+      "end": 170.49,
+      "matched": true
+    },
+    {
+      "text": "Dù bầu trời này có nắng hay mưa thì anh cũng đau rồi",
+      "is_chorus": false,
+      "start": 170.54,
+      "end": 176.02,
+      "matched": true
+    },
+    {
+      "text": "Dù lần này có thắng hay thua thì anh cũng đành thôi",
+      "is_chorus": false,
+      "start": 176.64,
+      "end": 182.32,
+      "matched": true
+    },
+    {
+      "text": "Nên đôi ta phải xa nhau mãi, em về bên người ta và xây đắp tương lai",
+      "is_chorus": true,
+      "start": 182.84,
+      "end": 189.65,
+      "matched": true
+    },
+    {
+      "text": "Cả một đời chỉ biết yêu em, nhưng giờ đây nhìn anh lắm bi hài",
+      "is_chorus": true,
+      "start": 189.7,
+      "end": 194.86,
+      "matched": true
+    },
+    {
+      "text": "Đôi chân anh rụng rơi như lá, mai này đây nhìn em lộng lẫy áo thêu hoa",
+      "is_chorus": true,
+      "start": 195.5,
+      "end": 201.06,
+      "matched": true
+    },
+    {
+      "text": "Một nụ cười cứ thế chia xa, xin đừng yêu, đừng thương xót anh mà, baby",
+      "is_chorus": true,
+      "start": 201.96,
+      "end": 208.52,
+      "matched": true
+    },
+    {
+      "text": "“Tôi nhất định đợi cô, xuân hạ thu đông tới, cô đừng quên tôi nha”",
+      "is_chorus": false,
+      "start": 211.34,
+      "end": 219.84,
+      "matched": true
+    },
+    {
+      "text": "Đôi chân anh rụng rơi như lá, mai này đây nhìn em lộng lẫy áo thêu hoa",
+      "is_chorus": true,
+      "start": 220.5,
+      "end": 226.36,
+      "matched": true
+    },
+    {
+      "text": "Một nụ cười cứ thế chia xa, xin đừng yêu, đừng thương xót anh mà, baby",
+      "is_chorus": true,
+      "start": 227.18,
+      "end": 233.94,
+      "matched": true
+    },
+    {
+      "text": "Dù bầu trời này có nắng hay mưa thì anh cũng đau rồi",
+      "is_chorus": false,
+      "start": 244.91,
+      "end": 251.66,
+      "matched": true
+    },
+    {
+      "text": "Dù lần này có thắng hay thua thì anh cũng đành thôi",
+      "is_chorus": false,
+      "start": 252.47,
+      "end": 260.8,
+      "matched": true
+    }
+  ],
+  "whisper_segments": [
+    {
+      "start": 27.18,
+      "end": 29.98,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "start": 41.64,
+      "end": 46.4,
+      "text": "Nếu có thế, xin em đừng dời xa lạnh"
+    },
+    {
+      "start": 48.04,
+      "end": 51.74,
+      "text": "Những khi yêu năm nào cháu lạnh"
+    },
+    {
+      "start": 54.52,
+      "end": 59.04,
+      "text": "Nhanh mạnh mắt trôi theo cả trời trong sáng"
+    },
+    {
+      "start": 59.04,
+      "end": 59.98,
+      "text": "Nếu có thế, xin em đừng dời xa lạnh"
+    },
+    {
+      "start": 60.94,
+      "end": 64.24,
+      "text": "Tuyết kết thúc thôi lòng cũng đành"
+    },
+    {
+      "start": 65.72,
+      "end": 68.98,
+      "text": "Đâu cần tôi, đâu cần rối"
+    },
+    {
+      "start": 68.98,
+      "end": 71.82,
+      "text": "Đâu cần yêu trên khỏe môi"
+    },
+    {
+      "start": 71.82,
+      "end": 75.34,
+      "text": "Em đi rồi thôi, anh lẽ nói"
+    },
+    {
+      "start": 75.98,
+      "end": 78.22,
+      "text": "Từ nay em mơ tôi"
+    },
+    {
+      "start": 78.22,
+      "end": 81.1,
+      "text": "Dù bầu trời này có nắng ngày mưa"
+    },
+    {
+      "start": 81.1,
+      "end": 83.52,
+      "text": "Thì anh cũng đau rồi"
+    },
+    {
+      "start": 84.36,
+      "end": 87.42,
+      "text": "Dù lần này có tháng ngày thua"
+    },
+    {
+      "start": 87.42,
+      "end": 89.94,
+      "text": "Thì anh cũng đành thôi"
+    },
+    {
+      "start": 90.62,
+      "end": 93.38,
+      "text": "Nên đôi ta phải xa nhau mai"
+    },
+    {
+      "start": 93.38,
+      "end": 97.52,
+      "text": "Em về bên người ta và say đất tương lai"
+    },
+    {
+      "start": 97.52,
+      "end": 99.98,
+      "text": "Cao một đời chỉ biết yêu em"
+    },
+    {
+      "start": 99.98,
+      "end": 102.72,
+      "text": "Nhưng giờ đây nhìn anh lắm bị hài"
+    },
+    {
+      "start": 103.36,
+      "end": 106.6,
+      "text": "Đôi chân anh rộng rơi như lai"
+    },
+    {
+      "start": 106.6,
+      "end": 109.7,
+      "text": "Ma này đây nhìn em lòng lấy áo theo hóa"
+    },
+    {
+      "start": 110.38,
+      "end": 112.6,
+      "text": "Một nụ cười cứ thế trên xa"
+    },
+    {
+      "start": 112.6,
+      "end": 115.28,
+      "text": "Đang xin đừng yêu đừng thương xót ai mà"
+    },
+    {
+      "start": 115.28,
+      "end": 117.28,
+      "text": "Baby yeah"
+    },
+    {
+      "start": 130.32,
+      "end": 133.12,
+      "text": "Yêu nhau bao lâu hôm nay xa nhau"
+    },
+    {
+      "start": 133.12,
+      "end": 135.94,
+      "text": "Con tìm ai không sao anh không đau"
+    },
+    {
+      "start": 135.94,
+      "end": 139.44,
+      "text": "Khuế mi này lâu bước đi thật màu"
+    },
+    {
+      "start": 139.44,
+      "end": 142.24,
+      "text": "Trái ngàn làm sao nói ra làm sao"
+    },
+    {
+      "start": 142.24,
+      "end": 144.6,
+      "text": "Nhớ nhau thì sao này"
+    },
+    {
+      "start": 145.64,
+      "end": 148.94,
+      "text": "Đôi khi anh muốn tầm tự anh thôi tình em sẽ chờ mong"
+    },
+    {
+      "start": 148.94,
+      "end": 152.12,
+      "text": "Đêm khuya tình vọng của đà mẹ trông tình anh còn giờ khớ"
+    },
+    {
+      "start": 152.12,
+      "end": 155.32,
+      "text": "Sao em không nói sao bao lâu xa nhau chẳng chờ trong"
+    },
+    {
+      "start": 155.32,
+      "end": 158.16,
+      "text": "Tình yêu trao em có chết vẫn đau lâu"
+    },
+    {
+      "start": 158.16,
+      "end": 164.32,
+      "text": "Đâu cần nói, đâu cần rồi, đau cần yêu trên khuê môi"
+    },
+    {
+      "start": 164.32,
+      "end": 167.6,
+      "text": "Em bị rồi thôi, anh lẽ lôi"
+    },
+    {
+      "start": 167.6,
+      "end": 170.54,
+      "text": "Từ nay em mất tôi"
+    },
+    {
+      "start": 170.54,
+      "end": 173.16,
+      "text": "Dù buồn trời này có đáng ngày mưa"
+    },
+    {
+      "start": 173.16,
+      "end": 175.84,
+      "text": "Thì anh cũng đau rồi"
+    },
+    {
+      "start": 176.64,
+      "end": 179.64,
+      "text": "Dù là này có thấm người thuộc"
+    },
+    {
+      "start": 179.64,
+      "end": 182.14,
+      "text": "Thì anh cũng đành thôi"
+    },
+    {
+      "start": 182.84,
+      "end": 185.26,
+      "text": "Nên được ta phải xa nhau mai"
+    },
+    {
+      "start": 185.26,
+      "end": 189.7,
+      "text": "Em về bên người ta vào xây đất tương lai"
+    },
+    {
+      "start": 189.7,
+      "end": 191.9,
+      "text": "Ca mặt đời chỉ biết yêu em"
+    },
+    {
+      "start": 191.9,
+      "end": 194.68,
+      "text": "Nhưng giờ đây nhìn anh non bị hài"
+    },
+    {
+      "start": 195.4,
+      "end": 198.5,
+      "text": "Nếu chân anh rộng rơi như lai"
+    },
+    {
+      "start": 198.5,
+      "end": 200.88,
+      "text": "Mai ngày đây nhìn em lòng lấy yêu theo hoa"
+    },
+    {
+      "start": 201.96,
+      "end": 207.14,
+      "text": "Một nụ cười cứ thế chỉ xa xin đừng yêu đừng thương sau đầy mà"
+    },
+    {
+      "start": 207.14,
+      "end": 208.34,
+      "text": "Baby"
+    },
+    {
+      "start": 211.34,
+      "end": 213.1,
+      "text": "Tôi nhất định đợi cô"
+    },
+    {
+      "start": 214.54,
+      "end": 216.2,
+      "text": "Sơn hạ thú đông tay"
+    },
+    {
+      "start": 217.76,
+      "end": 219.82,
+      "text": "Cô đừng quên tôi nha"
+    },
+    {
+      "start": 220.5,
+      "end": 223.28,
+      "text": "Đôi chân anh dùng rơi như là"
+    },
+    {
+      "start": 223.28,
+      "end": 226.18,
+      "text": "Mai đầy đêm em đồng đầy em theo hoa"
+    },
+    {
+      "start": 227.18,
+      "end": 230.86,
+      "text": "Một nụ cười cứ thế chỉ xa xin đừng yêu đừng thương sau đầy mà"
+    },
+    {
+      "start": 230.86,
+      "end": 233.76,
+      "text": "Dừng tương sốt anh mà, baby"
+    },
+    {
+      "start": 246.46,
+      "end": 251.48,
+      "text": "Xong một chơi có đáng ngày mơ thì anh cũng đau rồi"
+    },
+    {
+      "start": 252.86,
+      "end": 257.72,
+      "text": "Xong lần nay có tháng ngày thua thì anh cũng"
+    },
+    {
+      "start": 257.72,
+      "end": 260.62,
+      "text": "đành thôi"
+    }
+  ]
+}

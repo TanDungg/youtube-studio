@@ -1,0 +1,750 @@
+{
+  "song": "Về Bên Anh",
+  "slug": "03_Ve_Ben_Anh",
+  "duration": 302.92,
+  "match_ratio": 1.0,
+  "lines": [
+    {
+      "text": "Đã có lúc ấm áp đôi tay",
+      "is_chorus": false,
+      "start": 36.68,
+      "end": 39.07,
+      "matched": true
+    },
+    {
+      "text": "Cùng nhau nhìn lên trời cao",
+      "is_chorus": false,
+      "start": 39.12,
+      "end": 43.68,
+      "matched": true
+    },
+    {
+      "text": "Đến phút cuối em bước ra đi",
+      "is_chorus": false,
+      "start": 45.06,
+      "end": 47.77,
+      "matched": true
+    },
+    {
+      "text": "Làm sao để giữ được em",
+      "is_chorus": false,
+      "start": 47.82,
+      "end": 51.58,
+      "matched": true
+    },
+    {
+      "text": "Tìm hoài hình bóng lúc ấy, tìm hoài cảm giác bối rối",
+      "is_chorus": false,
+      "start": 52.12,
+      "end": 56.35,
+      "matched": true
+    },
+    {
+      "text": "Lòng này anh đã cố nói đừng đi",
+      "is_chorus": false,
+      "start": 56.4,
+      "end": 60.03,
+      "matched": true
+    },
+    {
+      "text": "Buổi chiều hôm ấy khuất lối, chìm vào bóng tối nhứt nhói",
+      "is_chorus": false,
+      "start": 60.08,
+      "end": 65.05,
+      "matched": true
+    },
+    {
+      "text": "Lệ nhòe hoen mắt chẳng thể ngừng rơi",
+      "is_chorus": false,
+      "start": 65.1,
+      "end": 68.69,
+      "matched": true
+    },
+    {
+      "text": "Ở nơi đó em có vui không?",
+      "is_chorus": false,
+      "start": 68.74,
+      "end": 72.93,
+      "matched": true
+    },
+    {
+      "text": "Người bên em có giống anh không?",
+      "is_chorus": false,
+      "start": 73.36,
+      "end": 77.24,
+      "matched": true
+    },
+    {
+      "text": "Họ có biết những lúc em đau",
+      "is_chorus": false,
+      "start": 77.76,
+      "end": 81.58,
+      "matched": true
+    },
+    {
+      "text": "Cần chia sớt với những u sầu",
+      "is_chorus": false,
+      "start": 82.23,
+      "end": 85.69,
+      "matched": true
+    },
+    {
+      "text": "Về bên anh gió lộng đồi hoang",
+      "is_chorus": true,
+      "start": 85.74,
+      "end": 90.09,
+      "matched": true
+    },
+    {
+      "text": "Ở bên anh yên giấc mơ màng",
+      "is_chorus": true,
+      "start": 90.14,
+      "end": 94.27,
+      "matched": true
+    },
+    {
+      "text": "Ngồi đây nghe tiếng lòng thở than",
+      "is_chorus": true,
+      "start": 94.32,
+      "end": 98.65,
+      "matched": true
+    },
+    {
+      "text": "Chờ mong ai hơi ấm nhẹ nhàng",
+      "is_chorus": true,
+      "start": 98.7,
+      "end": 103.11,
+      "matched": true
+    },
+    {
+      "text": "Dù rằng một giây nữa thôi, ghì chặt bờ môi xiết ôm",
+      "is_chorus": true,
+      "start": 103.16,
+      "end": 107.78,
+      "matched": true
+    },
+    {
+      "text": "Đừng vội vàng quên, rời xa anh mãi",
+      "is_chorus": true,
+      "start": 108.0,
+      "end": 111.52,
+      "matched": true
+    },
+    {
+      "text": "Xin đừng đi! Anh cần em, nhớ em",
+      "is_chorus": true,
+      "start": 114.14,
+      "end": 120.29,
+      "matched": true
+    },
+    {
+      "text": "Lá vàng rơi xuân hạ tới, đông và thu nhớ em!",
+      "is_chorus": true,
+      "start": 120.34,
+      "end": 128.49,
+      "matched": true
+    },
+    {
+      "text": "Anh có thể vẽ em thật kiêu sa",
+      "is_chorus": false,
+      "start": 149.0,
+      "end": 151.33,
+      "matched": true
+    },
+    {
+      "text": "Nét ngọc ngà trên áo còn thêu hoa",
+      "is_chorus": false,
+      "start": 151.38,
+      "end": 153.41,
+      "matched": true
+    },
+    {
+      "text": "Phút chạnh lòng anh cứ tưởng là khi xa",
+      "is_chorus": false,
+      "start": 153.46,
+      "end": 155.33,
+      "matched": true
+    },
+    {
+      "text": "Sẽ không buồn với những thứ mình đi qua",
+      "is_chorus": false,
+      "start": 155.38,
+      "end": 157.39,
+      "matched": true
+    },
+    {
+      "text": "Em ơi! Thanh xuân này ngắn ngủi",
+      "is_chorus": false,
+      "start": 157.44,
+      "end": 159.67,
+      "matched": true
+    },
+    {
+      "text": "Đôi giấy nhỏ làm sao viết thành văn",
+      "is_chorus": false,
+      "start": 159.72,
+      "end": 161.65,
+      "matched": true
+    },
+    {
+      "text": "Tơ vò còn vương lại khe núi",
+      "is_chorus": false,
+      "start": 161.7,
+      "end": 163.22,
+      "matched": true
+    },
+    {
+      "text": "Ôm cả bầu trời niên thiếu có đành chăng?",
+      "is_chorus": false,
+      "start": 163.27,
+      "end": 165.41,
+      "matched": true
+    },
+    {
+      "text": "Em biết không mùa xuân chẳng trọn vẹn",
+      "is_chorus": false,
+      "start": 165.46,
+      "end": 167.77,
+      "matched": true
+    },
+    {
+      "text": "Tim lạc đường khi ta chẳng thấy nhau",
+      "is_chorus": false,
+      "start": 167.82,
+      "end": 169.61,
+      "matched": true
+    },
+    {
+      "text": "Nhìn trăng kia vàng còn treo trước đầu ngõ",
+      "is_chorus": false,
+      "start": 169.66,
+      "end": 171.75,
+      "matched": true
+    },
+    {
+      "text": "Giờ em đi rồi mùa hạ hôm ấy đâu?",
+      "is_chorus": false,
+      "start": 171.8,
+      "end": 173.91,
+      "matched": true
+    },
+    {
+      "text": "Anh chẳng ước mình như là cánh chim",
+      "is_chorus": false,
+      "start": 173.96,
+      "end": 176.53,
+      "matched": true
+    },
+    {
+      "text": "Bay giữa muôn trùng đất mẹ này bao la",
+      "is_chorus": false,
+      "start": 176.58,
+      "end": 178.65,
+      "matched": true
+    },
+    {
+      "text": "Anh muốn được nghe giọng em nói",
+      "is_chorus": false,
+      "start": 178.7,
+      "end": 180.21,
+      "matched": true
+    },
+    {
+      "text": "Muốn thấy em cười bình yên chẳng sao cả, nghe anh!",
+      "is_chorus": false,
+      "start": 180.26,
+      "end": 182.49,
+      "matched": true
+    },
+    {
+      "text": "Về bên anh nhé em! Cầm tay anh nhé em",
+      "is_chorus": false,
+      "start": 182.54,
+      "end": 186.85,
+      "matched": true
+    },
+    {
+      "text": "Cùng bên nhau và sưởi ấm đêm đông buốt giá",
+      "is_chorus": false,
+      "start": 186.9,
+      "end": 191.03,
+      "matched": true
+    },
+    {
+      "text": "Lòng anh thương nhớ em, chìm vào trong giấc mơ",
+      "is_chorus": false,
+      "start": 191.08,
+      "end": 195.33,
+      "matched": true
+    },
+    {
+      "text": "Để con tim một lần nữa kêu tên",
+      "is_chorus": false,
+      "start": 195.38,
+      "end": 198.43,
+      "matched": true
+    },
+    {
+      "text": "Vì đôi lúc anh thấy em giận anh quá nên thôi",
+      "is_chorus": false,
+      "start": 198.48,
+      "end": 202.59,
+      "matched": true
+    },
+    {
+      "text": "Hình bóng ấy có thể phai nhòa nhưng chẳng xa xôi",
+      "is_chorus": false,
+      "start": 202.64,
+      "end": 206.93,
+      "matched": true
+    },
+    {
+      "text": "Cành phượng vĩ kia đã đâm chồi thay lá đơm bông",
+      "is_chorus": false,
+      "start": 206.98,
+      "end": 211.39,
+      "matched": true
+    },
+    {
+      "text": "Thì thôi nhé em cứ ở lại giây phút ta mong",
+      "is_chorus": false,
+      "start": 211.44,
+      "end": 216.02,
+      "matched": true
+    },
+    {
+      "text": "Đưa đôi tay nhìn lên trời, hương thơm kia tựa mây ngàn",
+      "is_chorus": false,
+      "start": 217.29,
+      "end": 221.33,
+      "matched": true
+    },
+    {
+      "text": "Anh muốn ôm bờ vai này, sao chẳng thấy",
+      "is_chorus": false,
+      "start": 221.38,
+      "end": 225.36,
+      "matched": true
+    },
+    {
+      "text": "Chợt bồi hồi vì lòng chưa quên, đoạn đường buồn vội vàng không tên",
+      "is_chorus": false,
+      "start": 225.94,
+      "end": 230.24,
+      "matched": true
+    },
+    {
+      "text": "Tiếc nuối ấy cứ thế vẫn mãi khắc sâu trên hàng mi",
+      "is_chorus": false,
+      "start": 234.38,
+      "end": 237.65,
+      "matched": true
+    },
+    {
+      "text": "Và rồi nhận ra yêu thương bên nhau dần vỡ nát",
+      "is_chorus": false,
+      "start": 237.7,
+      "end": 241.4,
+      "matched": true
+    },
+    {
+      "text": "Giọt lệ anh đã cố giấu bước tiếp để nhìn em bước đi",
+      "is_chorus": false,
+      "start": 241.94,
+      "end": 246.21,
+      "matched": true
+    },
+    {
+      "text": "Nơi đó anh nhớ em nhiều",
+      "is_chorus": false,
+      "start": 246.26,
+      "end": 250.02,
+      "matched": true
+    },
+    {
+      "text": "Về bên anh gió lộng đồi hoang",
+      "is_chorus": true,
+      "start": 251.16,
+      "end": 253.68,
+      "matched": true
+    },
+    {
+      "text": "Ở bên anh yên giấc mơ màng",
+      "is_chorus": true,
+      "start": 271.38,
+      "end": 275.47,
+      "matched": true
+    },
+    {
+      "text": "Ngồi đây nghe tiếng lòng thở than",
+      "is_chorus": true,
+      "start": 275.52,
+      "end": 280.12,
+      "matched": true
+    },
+    {
+      "text": "Chờ mong ai hơi ấm nhẹ nhàng",
+      "is_chorus": true,
+      "start": 280.6,
+      "end": 283.12,
+      "matched": true
+    }
+  ],
+  "whisper_segments": [
+    {
+      "start": 6.58,
+      "end": 9.14,
+      "text": "Ấy, em có lúc ấm áp đôi, chìm vào bóng lúc ấy, chìm vào bóng lúc ấy"
+    },
+    {
+      "start": 36.68,
+      "end": 39.12,
+      "text": "Đã có lúc ấm áp đôi thay"
+    },
+    {
+      "start": 39.12,
+      "end": 43.5,
+      "text": "Cùng nhóm nhìn lên trời cao"
+    },
+    {
+      "start": 45.06,
+      "end": 47.82,
+      "text": "Đen phút cuối em bước xa đi"
+    },
+    {
+      "start": 47.82,
+      "end": 51.4,
+      "text": "Làm sao để giữ được em"
+    },
+    {
+      "start": 52.12,
+      "end": 54.22,
+      "text": "Tìm hoài hình bóng lúc ấy"
+    },
+    {
+      "start": 54.22,
+      "end": 56.4,
+      "text": "Tìm hoài cảm giác bôi rối"
+    },
+    {
+      "start": 56.4,
+      "end": 58.58,
+      "text": "Lòng này anh đã cô nói"
+    },
+    {
+      "start": 59.12,
+      "end": 60.08,
+      "text": "Đừng đi"
+    },
+    {
+      "start": 60.08,
+      "end": 62.02,
+      "text": "Bụi chiều hôm ấy"
+    },
+    {
+      "start": 62.02,
+      "end": 64.16,
+      "text": "Khuất lối chìm vào bóng tối"
+    },
+    {
+      "start": 64.16,
+      "end": 66.24,
+      "text": "Nhất nhói lệ nhỏ em mắt"
+    },
+    {
+      "start": 66.24,
+      "end": 68.74,
+      "text": "Chẳng thể mừng rời"
+    },
+    {
+      "start": 68.74,
+      "end": 72.8,
+      "text": "Ở nơi đó em có vui khâu"
+    },
+    {
+      "start": 73.36,
+      "end": 77.06,
+      "text": "Người bên em có dấu anh không"
+    },
+    {
+      "start": 77.76,
+      "end": 81.4,
+      "text": "Họ có biết những lúc em đau"
+    },
+    {
+      "start": 82.24,
+      "end": 85.74,
+      "text": "Cần chia sắt với những u sầu"
+    },
+    {
+      "start": 85.74,
+      "end": 90.14,
+      "text": "Về bên anh do lộng đôi hoa"
+    },
+    {
+      "start": 90.14,
+      "end": 94.32,
+      "text": "Ở bên anh yên giấc mơ mang"
+    },
+    {
+      "start": 94.32,
+      "end": 98.7,
+      "text": "Mồi đầy nghe tiếng lòng thơ thắng"
+    },
+    {
+      "start": 98.7,
+      "end": 103.16,
+      "text": "Chờ mong ngay hơi âm nhẽ nhắm"
+    },
+    {
+      "start": 103.16,
+      "end": 105.58,
+      "text": "Dù rằng một giây nữa thôi"
+    },
+    {
+      "start": 105.58,
+      "end": 108.0,
+      "text": "Gì chặt bờ môi siết nộng"
+    },
+    {
+      "start": 108.0,
+      "end": 111.34,
+      "text": "Đừng vội vàng quên rơi xa anh mà"
+    },
+    {
+      "start": 114.14,
+      "end": 120.34,
+      "text": "Xin đừng đi, anh cần em nhớ em"
+    },
+    {
+      "start": 120.34,
+      "end": 127.66,
+      "text": "Lá vàng dưới, xuất hà tới, đông và thú nhớ"
+    },
+    {
+      "start": 148.52,
+      "end": 149.0,
+      "text": "love"
+    },
+    {
+      "start": 149.0,
+      "end": 151.38,
+      "text": "Anh có thể vẽ em phải kêu xa"
+    },
+    {
+      "start": 151.38,
+      "end": 154.24,
+      "text": "Nét ngọc ngà trên áo còn theo hoa phút chạy lòng"
+    },
+    {
+      "start": 154.24,
+      "end": 155.38,
+      "text": "Anh cứ tưởng là khi xa"
+    },
+    {
+      "start": 155.38,
+      "end": 158.06,
+      "text": "Sẽ không buồn với những thứ mình đi qua em ơi"
+    },
+    {
+      "start": 158.06,
+      "end": 159.72,
+      "text": "Thanh xuân anh anh ngủi"
+    },
+    {
+      "start": 159.72,
+      "end": 161.98,
+      "text": "Đôi xây nhỏ làm sao phép thành văn tơ"
+    },
+    {
+      "start": 161.98,
+      "end": 164.4,
+      "text": "Vò còn vương lại ghê núi ông cả bầu trời"
+    },
+    {
+      "start": 164.4,
+      "end": 165.46,
+      "text": "Nên thiếu có đánh trăng"
+    },
+    {
+      "start": 165.46,
+      "end": 167.82,
+      "text": "Em biết không một suân chẳng chọn vẹn"
+    },
+    {
+      "start": 167.82,
+      "end": 169.66,
+      "text": "Tìm lạc đường thì ta chẳng thấy nhau"
+    },
+    {
+      "start": 169.66,
+      "end": 171.52,
+      "text": "Nhìn chăng kia vàng còn chéo trước đầu"
+    },
+    {
+      "start": 171.52,
+      "end": 173.96,
+      "text": "Nọ giờ em đi rồi mò hạ không mấy đâu"
+    },
+    {
+      "start": 173.96,
+      "end": 176.58,
+      "text": "Anh chẳng ước mình như là cánh chim"
+    },
+    {
+      "start": 176.58,
+      "end": 178.7,
+      "text": "Bây giờ muốn chung đứt mẹ này bao la"
+    },
+    {
+      "start": 178.7,
+      "end": 180.26,
+      "text": "Anh muốn đứt nghe dòng em nói"
+    },
+    {
+      "start": 180.26,
+      "end": 183.02,
+      "text": "Món thấy em cười bình yên chẳng sao cả nghe anh"
+    },
+    {
+      "start": 183.02,
+      "end": 186.9,
+      "text": "Bên anh nhé em, cầm tay anh nhé em"
+    },
+    {
+      "start": 186.9,
+      "end": 190.08,
+      "text": "Cùng bên nhau và sư ấm đêm đồng"
+    },
+    {
+      "start": 190.08,
+      "end": 192.64,
+      "text": "Bột xa lòng anh thương nhớ"
+    },
+    {
+      "start": 192.64,
+      "end": 196.24,
+      "text": "Em chỉ vào trong giấc nơ để con tim"
+    },
+    {
+      "start": 196.24,
+      "end": 199.44,
+      "text": "Một lần nữa kêu tên vì đôi lúc"
+    },
+    {
+      "start": 199.44,
+      "end": 202.64,
+      "text": "Anh thấy em dặn lành quá nên thôi"
+    },
+    {
+      "start": 202.64,
+      "end": 206.98,
+      "text": "Hình bóng anh có thể phai nhỏ à nhưng chắc xa xôi"
+    },
+    {
+      "start": 206.98,
+      "end": 209.14,
+      "text": "Thành phương bị kia đã đâm trôi"
+    },
+    {
+      "start": 209.14,
+      "end": 211.44,
+      "text": "Thầy là đâm bóng"
+    },
+    {
+      "start": 211.44,
+      "end": 215.84,
+      "text": "Thì thôi nhé em cứ lại dày phút ta mô"
+    },
+    {
+      "start": 217.1,
+      "end": 219.6,
+      "text": "Đôi đôi tay nhìn lên chạy"
+    },
+    {
+      "start": 219.6,
+      "end": 221.38,
+      "text": "Hương thăm kia tựa mấy ngàn"
+    },
+    {
+      "start": 221.38,
+      "end": 225.18,
+      "text": "Anh muốn ôm bờ vai này sao chẳng thấy"
+    },
+    {
+      "start": 225.18,
+      "end": 227.86,
+      "text": "Trời bơ môi vì lòng chứ quên"
+    },
+    {
+      "start": 227.86,
+      "end": 230.06,
+      "text": "Bạn đừng buồn vội vàng không tên"
+    },
+    {
+      "start": 234.38,
+      "end": 237.7,
+      "text": "Tịch lý cứ thế bên may khức xấu trên hàng ní"
+    },
+    {
+      "start": 237.7,
+      "end": 241.22,
+      "text": "Và rồi nhận ra yêu thương bên nhau dần vỡ nát"
+    },
+    {
+      "start": 242.0,
+      "end": 246.26,
+      "text": "Rột lệ anh đã cố râu bước tiếp để nhìn em bước đi"
+    },
+    {
+      "start": 246.26,
+      "end": 249.84,
+      "text": "Nơi đó anh nhớ em nhiều"
+    },
+    {
+      "start": 249.84,
+      "end": 254.2,
+      "text": "Về bên anh rõ lộng đôi mắt"
+    },
+    {
+      "start": 254.2,
+      "end": 258.22,
+      "text": "Và bên anh nghe giấc hơ mà"
+    },
+    {
+      "start": 258.22,
+      "end": 262.9,
+      "text": "Ngồi đây nhé tiếng đồng thơ thắt"
+    },
+    {
+      "start": 262.9,
+      "end": 267.14,
+      "text": "Chờ mong ai hơi ấm nhẹ nhau"
+    },
+    {
+      "start": 267.9,
+      "end": 271.38,
+      "text": "Bình dương gió mong lúc"
+    },
+    {
+      "start": 271.38,
+      "end": 275.52,
+      "text": "Hờ bên anh yên sức mơ mơ"
+    },
+    {
+      "start": 275.52,
+      "end": 279.94,
+      "text": "Tồi đầy nghe tiếng mong thơ thơ"
+    },
+    {
+      "start": 279.94,
+      "end": 286.68,
+      "text": "Chờ mong ai hơi ấm nhẹ nhau"
+    },
+    {
+      "start": 301.5,
+      "end": 302.9,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ]
+}

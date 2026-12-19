@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suno Music Downloader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">♫</div>
+        <div>
+          <h1>Suno Downloader</h1>
+          <p class="subtitle">Quét & tải nhanh MP3 từ Suno.com</p>
+        </div>
+      </div>
+      <button id="btnRescan" class="icon-btn" title="Quét lại trang">↻ Quét lại</button>
+    </header>
+
+    <div id="notSunoBanner" class="banner hidden">
+      Hãy mở trang <strong>suno.com</strong> (Library, Create hoặc Playlist của bạn) rồi bấm lại vào tiện ích này.
+    </div>
+
+    <div id="mainContent" class="main">
+      <section class="settings">
+        <div class="field-row">
+          <label for="folderInput">Thư mục lưu (trong Downloads):</label>
+          <input id="folderInput" type="text" value="Suno_Lofi" placeholder="VD: Suno_Lofi" />
+        </div>
+        <div class="toggles">
+          <label class="checkbox-label">
+            <input id="chkNumbering" type="checkbox" checked />
+            <span>Đánh số (01 - ...)</span>
+          </label>
+          <label class="checkbox-label">
+            <input id="chkLyrics" type="checkbox" />
+            <span>Kèm Lyrics (.txt)</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="toolbar">
+        <label class="checkbox-label select-all">
+          <input id="chkSelectAll" type="checkbox" />
+          <span id="selectCountLabel">Chọn tất cả (0/0)</span>
+        </label>
+        <input id="searchInput" type="search" placeholder="Tìm tên bài..." />
+      </section>
+
+      <section id="trackList" class="track-list">
+        <div class="empty-state">Đang quét danh sách bài hát trên trang...</div>
+      </section>
+
+      <section id="progressBox" class="progress-box hidden">
+        <div class="progress-bar-bg">
+          <div id="progressBar" class="progress-bar-fill"></div>
+        </div>
+        <div class="progress-row">
+          <span id="progressText" class="progress-text">Đang chuẩn bị...</span>
+          <button id="btnCancel" class="btn-cancel hidden">Dừng</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <button id="btnDownloadSelected" class="btn-primary" disabled>
+          Tải 0 bài đã chọn
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

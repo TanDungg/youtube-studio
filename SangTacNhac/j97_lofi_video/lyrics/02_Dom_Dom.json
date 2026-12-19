@@ -1,0 +1,578 @@
+{
+  "song": "Đom Đóm",
+  "slug": "02_Dom_Dom",
+  "duration": 280.0,
+  "match_ratio": 1.0,
+  "lines": [
+    {
+      "text": "Người giờ còn đây không? Thuyền này liệu còn sang sông?",
+      "is_chorus": false,
+      "start": 37.42,
+      "end": 41.42,
+      "matched": true
+    },
+    {
+      "text": "Buổi chiều dài mênh mông, lòng người giờ hòa hay đông?",
+      "is_chorus": false,
+      "start": 41.78,
+      "end": 45.49,
+      "matched": true
+    },
+    {
+      "text": "Hồng mắt em cả bầu trời đỏ hoen",
+      "is_chorus": false,
+      "start": 45.54,
+      "end": 49.43,
+      "matched": true
+    },
+    {
+      "text": "Ta như đứa trẻ ngây thơ, quên đi tháng ngày ngu ngơ...",
+      "is_chorus": false,
+      "start": 50.0,
+      "end": 54.35,
+      "matched": true
+    },
+    {
+      "text": "Người là ngàn mây bay, mình là giọt sầu chia tay",
+      "is_chorus": false,
+      "start": 54.4,
+      "end": 58.55,
+      "matched": true
+    },
+    {
+      "text": "Người cạn bầu không say, còn mình giãi bày trong đây",
+      "is_chorus": false,
+      "start": 58.6,
+      "end": 62.87,
+      "matched": true
+    },
+    {
+      "text": "Này gió ơi! Đừng vội vàng lắng nghe được không?",
+      "is_chorus": false,
+      "start": 62.92,
+      "end": 68.5,
+      "matched": true
+    },
+    {
+      "text": "Gió ơi xin đừng lấy em đi",
+      "is_chorus": true,
+      "start": 71.65,
+      "end": 75.55,
+      "matched": true
+    },
+    {
+      "text": "Hãy mang em về chốn xuân thì",
+      "is_chorus": true,
+      "start": 75.6,
+      "end": 79.85,
+      "matched": true
+    },
+    {
+      "text": "Ngày nào còn bồi hồi tóc xanh",
+      "is_chorus": true,
+      "start": 79.9,
+      "end": 82.47,
+      "matched": true
+    },
+    {
+      "text": "Ngày nào còn trò chuyện với anh",
+      "is_chorus": true,
+      "start": 82.52,
+      "end": 84.67,
+      "matched": true
+    },
+    {
+      "text": "Em nói em thương anh mà, nói em yêu anh mà",
+      "is_chorus": true,
+      "start": 84.72,
+      "end": 89.09,
+      "matched": true
+    },
+    {
+      "text": "Cớ sao ta lại hóa chia xa?",
+      "is_chorus": true,
+      "start": 89.14,
+      "end": 93.21,
+      "matched": true
+    },
+    {
+      "text": "Đóa phong lan lặng lẽ mơ màng",
+      "is_chorus": true,
+      "start": 93.26,
+      "end": 97.48,
+      "matched": true
+    },
+    {
+      "text": "Nàng dịu dàng tựa đèn phố vinh",
+      "is_chorus": true,
+      "start": 97.84,
+      "end": 100.11,
+      "matched": true
+    },
+    {
+      "text": "Đẹp rạng ngời chẳng cần cố xinh...",
+      "is_chorus": true,
+      "start": 100.16,
+      "end": 102.96,
+      "matched": true
+    },
+    {
+      "text": "Xa nhau xa nhau, thôi thì nỗi nhớ hà cớ gì người mang?",
+      "is_chorus": false,
+      "start": 133.05,
+      "end": 136.7,
+      "matched": true
+    },
+    {
+      "text": "Bên nhau không lâu, như là tờ giấy người thấy này nghìn trang",
+      "is_chorus": false,
+      "start": 137.28,
+      "end": 140.97,
+      "matched": true
+    },
+    {
+      "text": "Vậy hãy để màu nắng phiêu du, phiêu du trên đỉnh đầu",
+      "is_chorus": false,
+      "start": 141.02,
+      "end": 143.53,
+      "matched": true
+    },
+    {
+      "text": "Và sẽ nói em nghe, em nghe câu chuyện này là...",
+      "is_chorus": false,
+      "start": 143.58,
+      "end": 145.99,
+      "matched": true
+    },
+    {
+      "text": "Cả bầu trời vàng, đỏ, tím, xanh xanh...",
+      "is_chorus": false,
+      "start": 146.04,
+      "end": 148.27,
+      "matched": true
+    },
+    {
+      "text": "Em luôn tồn tại ở trong trái tim anh",
+      "is_chorus": false,
+      "start": 148.32,
+      "end": 150.77,
+      "matched": true
+    },
+    {
+      "text": "Thuở mới niên thời tay nắm tay",
+      "is_chorus": false,
+      "start": 150.82,
+      "end": 154.8,
+      "matched": true
+    },
+    {
+      "text": "Cành lá me vàng ôm đắm say",
+      "is_chorus": false,
+      "start": 155.27,
+      "end": 158.87,
+      "matched": true
+    },
+    {
+      "text": "Nhẹ nhàng lá rơi, đọng lại vấn vương ven đường",
+      "is_chorus": false,
+      "start": 158.92,
+      "end": 164.62,
+      "matched": true
+    },
+    {
+      "text": "Gió ơi xin đừng lấy em đi",
+      "is_chorus": true,
+      "start": 167.95,
+      "end": 171.69,
+      "matched": true
+    },
+    {
+      "text": "Hãy mang em về chốn xuân thì",
+      "is_chorus": true,
+      "start": 171.74,
+      "end": 175.89,
+      "matched": true
+    },
+    {
+      "text": "Ngày nào còn bồi hồi tóc xanh",
+      "is_chorus": true,
+      "start": 175.94,
+      "end": 178.53,
+      "matched": true
+    },
+    {
+      "text": "Ngày nào còn trò chuyện với anh",
+      "is_chorus": true,
+      "start": 178.58,
+      "end": 180.4,
+      "matched": true
+    },
+    {
+      "text": "Em nói em thương anh mà, nói em yêu anh mà",
+      "is_chorus": true,
+      "start": 180.45,
+      "end": 185.0,
+      "matched": true
+    },
+    {
+      "text": "Cớ sao ta lại hóa chia xa?",
+      "is_chorus": true,
+      "start": 185.05,
+      "end": 189.17,
+      "matched": true
+    },
+    {
+      "text": "Đóa phong lan lặng lẽ mơ màng",
+      "is_chorus": true,
+      "start": 189.22,
+      "end": 193.43,
+      "matched": true
+    },
+    {
+      "text": "Nàng dịu dàng tựa đèn phố vinh",
+      "is_chorus": true,
+      "start": 193.48,
+      "end": 196.28,
+      "matched": true
+    },
+    {
+      "text": "Đẹp rạng ngời chẳng cần cố xinh...",
+      "is_chorus": true,
+      "start": 269.56,
+      "end": 272.08,
+      "matched": true
+    }
+  ],
+  "whisper_segments": [
+    {
+      "start": 25.36,
+      "end": 29.98,
+      "text": "Ngày ủng hộ, ngay mặt em và ngay mặt em"
+    },
+    {
+      "start": 31.46,
+      "end": 32.14,
+      "text": "Uuuu"
+    },
+    {
+      "start": 32.14,
+      "end": 32.94,
+      "text": "Uuuu"
+    },
+    {
+      "start": 33.9,
+      "end": 34.58,
+      "text": "Uuuu"
+    },
+    {
+      "start": 36.74,
+      "end": 37.42,
+      "text": "Uuuu"
+    },
+    {
+      "start": 37.42,
+      "end": 38.92,
+      "text": "Người giờ con đấy không"
+    },
+    {
+      "start": 38.92,
+      "end": 41.24,
+      "text": "Thuyền này liệu con sáng sống"
+    },
+    {
+      "start": 42.0,
+      "end": 43.36,
+      "text": "Buổi chiều dài mấy mông"
+    },
+    {
+      "start": 43.36,
+      "end": 45.54,
+      "text": "Lòng người giờ hoa hay đông"
+    },
+    {
+      "start": 45.54,
+      "end": 46.9,
+      "text": "Hồng mắt em"
+    },
+    {
+      "start": 46.9,
+      "end": 49.44,
+      "text": "Ca bầu trời đô em"
+    },
+    {
+      "start": 50.0,
+      "end": 52.16,
+      "text": "Ta như đưa trẻ ngày thơ"
+    },
+    {
+      "start": 52.16,
+      "end": 54.4,
+      "text": "Quên đi thang ngày buồn ngờ"
+    },
+    {
+      "start": 54.4,
+      "end": 56.5,
+      "text": "Người là ngàn mấy bẫy"
+    },
+    {
+      "start": 56.5,
+      "end": 58.6,
+      "text": "Mình là giọt sâu chiếc tay"
+    },
+    {
+      "start": 58.6,
+      "end": 60.76,
+      "text": "Người cặn bầu không say"
+    },
+    {
+      "start": 60.76,
+      "end": 62.92,
+      "text": "Còn mình dạy bây trong đấy"
+    },
+    {
+      "start": 62.92,
+      "end": 64.48,
+      "text": "Này so ơi"
+    },
+    {
+      "start": 64.48,
+      "end": 66.58,
+      "text": "Đừng vội vàng lắng nghe"
+    },
+    {
+      "start": 66.58,
+      "end": 68.32,
+      "text": "Được không?"
+    },
+    {
+      "start": 71.5,
+      "end": 72.9,
+      "text": "So ơi"
+    },
+    {
+      "start": 72.9,
+      "end": 75.6,
+      "text": "Xin đừng lấy em đi"
+    },
+    {
+      "start": 75.6,
+      "end": 78.22,
+      "text": "Hãy mang em về"
+    },
+    {
+      "start": 78.22,
+      "end": 79.9,
+      "text": "Chốn xuân thì"
+    },
+    {
+      "start": 79.9,
+      "end": 81.92,
+      "text": "Ngày nào còn bôi hôi"
+    },
+    {
+      "start": 81.92,
+      "end": 82.52,
+      "text": "Tóc say"
+    },
+    {
+      "start": 82.52,
+      "end": 84.72,
+      "text": "Ngày nào còn trò chuyện với anh"
+    },
+    {
+      "start": 84.72,
+      "end": 86.42,
+      "text": "Em nói em thương anh"
+    },
+    {
+      "start": 86.42,
+      "end": 93.26,
+      "text": "Mà nói em yêu anh, mà cơ sao ta lại hóa chia xa"
+    },
+    {
+      "start": 93.26,
+      "end": 97.3,
+      "text": "Đóa phong làng, làng lẽ bơ mà"
+    },
+    {
+      "start": 97.84,
+      "end": 102.78,
+      "text": "Nàng diệu dàng tựa đen phố vinh, đẹp dạng người chẳng cần cô sinh"
+    },
+    {
+      "start": 119.14,
+      "end": 119.66,
+      "text": "Wohohohohoh"
+    },
+    {
+      "start": 128.08,
+      "end": 128.6,
+      "text": "Wohohohoh"
+    },
+    {
+      "start": 129.2,
+      "end": 129.72,
+      "text": "Wohohohoh"
+    },
+    {
+      "start": 129.72,
+      "end": 130.76,
+      "text": "Wohohohohoh"
+    },
+    {
+      "start": 130.76,
+      "end": 131.42,
+      "text": "Wohohohohoh"
+    },
+    {
+      "start": 132.82,
+      "end": 134.38,
+      "text": "Sa nhau xa nhau"
+    },
+    {
+      "start": 134.38,
+      "end": 136.52,
+      "text": "Thôi thì n philosophical gì người mang"
+    },
+    {
+      "start": 137.28,
+      "end": 138.74,
+      "text": "Ven nhau không lâu"
+    },
+    {
+      "start": 138.74,
+      "end": 141.02,
+      "text": "Như là tờ giấy người thấy nền nghìn trang"
+    },
+    {
+      "start": 141.02,
+      "end": 142.34,
+      "text": "Vậy để màu nắng phíu dũ"
+    },
+    {
+      "start": 142.34,
+      "end": 143.58,
+      "text": "Phíu dũ trên linh đầu"
+    },
+    {
+      "start": 143.58,
+      "end": 144.52,
+      "text": "Và sẽ nói em nghe"
+    },
+    {
+      "start": 144.52,
+      "end": 146.04,
+      "text": "Em nghe câu chuyện này là"
+    },
+    {
+      "start": 146.04,
+      "end": 148.32,
+      "text": "Cả bầu trời vàng đò tim xanh xanh"
+    },
+    {
+      "start": 148.32,
+      "end": 150.82,
+      "text": "Em luôn tồn tại ở trong trái thì mai"
+    },
+    {
+      "start": 150.82,
+      "end": 153.08,
+      "text": "Thua mới niên thời"
+    },
+    {
+      "start": 153.08,
+      "end": 154.62,
+      "text": "Tây nắm tay"
+    },
+    {
+      "start": 155.28,
+      "end": 158.92,
+      "text": "Cành lã mê và ngôn đắm say"
+    },
+    {
+      "start": 158.92,
+      "end": 160.98,
+      "text": "Nhẹ nhàng lá rơi"
+    },
+    {
+      "start": 160.98,
+      "end": 164.44,
+      "text": "Cộng lại vẫn vương vén đường"
+    },
+    {
+      "start": 167.72,
+      "end": 171.74,
+      "text": "Xóa ơi xin đừng lấy em đi"
+    },
+    {
+      "start": 171.74,
+      "end": 175.94,
+      "text": "Hãy mang em về chốn xuân thì"
+    },
+    {
+      "start": 175.94,
+      "end": 178.58,
+      "text": "Đây nào còn bôi hơi tóc xanh"
+    },
+    {
+      "start": 178.58,
+      "end": 180.74,
+      "text": "Này nào còn trò chuyện với anh"
+    },
+    {
+      "start": 180.74,
+      "end": 182.94,
+      "text": "Nên nói em thương anh mà"
+    },
+    {
+      "start": 182.94,
+      "end": 185.16,
+      "text": "Nói em yêu anh mà"
+    },
+    {
+      "start": 185.16,
+      "end": 189.22,
+      "text": "Cứ sao ta lại hóa chia xa"
+    },
+    {
+      "start": 189.22,
+      "end": 193.48,
+      "text": "Đóa phong làn lặng lẽ mơ mang"
+    },
+    {
+      "start": 193.48,
+      "end": 196.1,
+      "text": "Nàng dịu rằng tựa đen phố vinh"
+    },
+    {
+      "start": 196.1,
+      "end": 198.72,
+      "text": "Đẹp giãn lời chẳng cần cô sinh"
+    },
+    {
+      "start": 241.7,
+      "end": 244.66,
+      "text": "Hãy subscribe cho kênh La La School Để không bỏ lỡ những video hấp dẫn"
+    },
+    {
+      "start": 256.1,
+      "end": 259.06,
+      "text": "Ta lại hóa chia sát"
+    },
+    {
+      "start": 259.06,
+      "end": 263.96,
+      "text": "Đóa phong làn, lòng lém mơ màn"
+    },
+    {
+      "start": 263.96,
+      "end": 266.6,
+      "text": "Đem giữ rằng tựa đen phố vinh"
+    },
+    {
+      "start": 268.1,
+      "end": 273.66,
+      "text": "Đẹp sẵn ơi, chẳng cần cô xin"
+    }
+  ]
+}

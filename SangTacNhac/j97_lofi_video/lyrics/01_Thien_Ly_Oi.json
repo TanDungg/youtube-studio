@@ -1,0 +1,578 @@
+{
+  "song": "Thiên Lý Ơi",
+  "slug": "01_Thien_Ly_Oi",
+  "duration": 244.8,
+  "match_ratio": 0.98,
+  "lines": [
+    {
+      "text": "Ngày hôm nay trời trong xanh, đẹp như tranh",
+      "is_chorus": false,
+      "start": 23.66,
+      "end": 25.89,
+      "matched": true
+    },
+    {
+      "text": "Mình cùng dạo vòng quanh cả thế giới, đừng vội nhanh",
+      "is_chorus": false,
+      "start": 25.94,
+      "end": 28.65,
+      "matched": true
+    },
+    {
+      "text": "Một hành trình nhật ký yêu thương đời mình",
+      "is_chorus": false,
+      "start": 28.7,
+      "end": 30.89,
+      "matched": true
+    },
+    {
+      "text": "Hát vu vơ về tình đầu em ơi",
+      "is_chorus": false,
+      "start": 30.94,
+      "end": 33.6,
+      "matched": true
+    },
+    {
+      "text": "Ngày hôm ấy là cô bé tuổi đôi mươi",
+      "is_chorus": false,
+      "start": 34.3,
+      "end": 36.83,
+      "matched": true
+    },
+    {
+      "text": "Vậy mà giờ đã lớn trưởng thành hơn, mặc váy cưới",
+      "is_chorus": false,
+      "start": 36.88,
+      "end": 39.43,
+      "matched": true
+    },
+    {
+      "text": "Chẳng điều gì dừng bước em tôi",
+      "is_chorus": false,
+      "start": 39.48,
+      "end": 41.09,
+      "matched": true
+    },
+    {
+      "text": "Vì người mãi kiêu sa đẹp tuyệt vời",
+      "is_chorus": false,
+      "start": 41.14,
+      "end": 43.8,
+      "matched": true
+    },
+    {
+      "text": "Anh ở vùng quê khu nghèo khó đó",
+      "is_chorus": false,
+      "start": 44.42,
+      "end": 47.71,
+      "matched": true
+    },
+    {
+      "text": "Có trăm điều khó",
+      "is_chorus": false,
+      "start": 47.76,
+      "end": 49.75,
+      "matched": true
+    },
+    {
+      "text": "Muốn lên thành phố nên phải cố",
+      "is_chorus": false,
+      "start": 49.8,
+      "end": 52.81,
+      "matched": true
+    },
+    {
+      "text": "Sao cho bụng anh luôn no",
+      "is_chorus": false,
+      "start": 52.86,
+      "end": 55.11,
+      "matched": true
+    },
+    {
+      "text": "Thế rồi gặp em",
+      "is_chorus": false,
+      "start": 55.16,
+      "end": 57.08,
+      "matched": true
+    },
+    {
+      "text": "Những vụn vỡ đã lỡ đêm lại nhớ",
+      "is_chorus": false,
+      "start": 57.22,
+      "end": 60.61,
+      "matched": true
+    },
+    {
+      "text": "Nằm mơ gọi tên em",
+      "is_chorus": false,
+      "start": 60.66,
+      "end": 65.16,
+      "matched": true
+    },
+    {
+      "text": "Thiên lý ơi, em có thể ở lại đây không?",
+      "is_chorus": true,
+      "start": 66.8,
+      "end": 71.14,
+      "matched": true
+    },
+    {
+      "text": "Biết chăng ngoài trời mưa giông, nhiều cô đơn lắm em",
+      "is_chorus": true,
+      "start": 71.5,
+      "end": 76.02,
+      "matched": true
+    },
+    {
+      "text": "Thiên lý ơi, anh chỉ mong người bình yên thôi",
+      "is_chorus": true,
+      "start": 77.48,
+      "end": 81.71,
+      "matched": true
+    },
+    {
+      "text": "Nắm tay ghì chặt đôi môi, rồi ngồi giữa lưng đồi",
+      "is_chorus": true,
+      "start": 81.76,
+      "end": 86.98,
+      "matched": true
+    },
+    {
+      "text": "Em yêu ai, em đang yêu thương ai?",
+      "is_chorus": false,
+      "start": 109.74,
+      "end": 112.0,
+      "matched": true
+    },
+    {
+      "text": "Hay em đang cô đơn, chờ mai sau cho tương lai?",
+      "is_chorus": false,
+      "start": 112.22,
+      "end": 114.77,
+      "matched": true
+    },
+    {
+      "text": "Sao không yêu ngay bây giờ, mang cho anh những ngây thơ?",
+      "is_chorus": false,
+      "start": 114.82,
+      "end": 117.45,
+      "matched": true
+    },
+    {
+      "text": "Đêm nay có nằm mơ, bơ vơ như kẻ làm thơ",
+      "is_chorus": false,
+      "start": 117.5,
+      "end": 119.81,
+      "matched": true
+    },
+    {
+      "text": "Ngồi một mình để rồi lại ngẩn ngơ",
+      "is_chorus": false,
+      "start": 119.86,
+      "end": 121.51,
+      "matched": true
+    },
+    {
+      "text": "Người thì về còn người ở lại, mà lòng thì ngẩn ngơ",
+      "is_chorus": false,
+      "start": 121.56,
+      "end": 124.48,
+      "matched": true
+    },
+    {
+      "text": "Bầu trời nào mình từng ngọt ngào, rồi khẽ tay nắm tay",
+      "is_chorus": false,
+      "start": 124.53,
+      "end": 127.21,
+      "matched": true
+    },
+    {
+      "text": "Áo em khẽ bay nhẹ lay",
+      "is_chorus": false,
+      "start": 127.26,
+      "end": 129.84,
+      "matched": true
+    },
+    {
+      "text": "Anh ở vùng quê khu nghèo khó đó",
+      "is_chorus": false,
+      "start": 130.44,
+      "end": 133.65,
+      "matched": true
+    },
+    {
+      "text": "Có trăm điều khó",
+      "is_chorus": false,
+      "start": 133.7,
+      "end": 135.87,
+      "matched": true
+    },
+    {
+      "text": "Muốn lên thành phố nên phải cố",
+      "is_chorus": false,
+      "start": 135.92,
+      "end": 138.75,
+      "matched": true
+    },
+    {
+      "text": "Sao cho bụng anh luôn no",
+      "is_chorus": false,
+      "start": 138.8,
+      "end": 141.15,
+      "matched": true
+    },
+    {
+      "text": "Thế rồi gặp em",
+      "is_chorus": false,
+      "start": 141.2,
+      "end": 143.1,
+      "matched": true
+    },
+    {
+      "text": "Những vụn vỡ đã lỡ đêm lại nhớ",
+      "is_chorus": false,
+      "start": 143.2,
+      "end": 146.82,
+      "matched": true
+    },
+    {
+      "text": "Nằm mơ gọi tên em",
+      "is_chorus": false,
+      "start": 146.98,
+      "end": 151.18,
+      "matched": true
+    },
+    {
+      "text": "Mãi cô đơn mất thôi",
+      "is_chorus": false,
+      "start": 151.86,
+      "end": 153.29,
+      "matched": true
+    },
+    {
+      "text": "Thiên lý ơi, em có thể ở lại đây không?",
+      "is_chorus": true,
+      "start": 153.34,
+      "end": 157.22,
+      "matched": true
+    },
+    {
+      "text": "Biết chăng ngoài trời mưa giông, nhiều cô đơn lắm em",
+      "is_chorus": true,
+      "start": 157.74,
+      "end": 162.54,
+      "matched": true
+    },
+    {
+      "text": "Thiên lý ơi, anh chỉ mong người bình yên thôi",
+      "is_chorus": true,
+      "start": 163.66,
+      "end": 168.04,
+      "matched": true
+    },
+    {
+      "text": "Nắm tay ghì chặt đôi môi, rồi ngồi giữa lưng đồi",
+      "is_chorus": true,
+      "start": 168.32,
+      "end": 173.06,
+      "matched": true
+    },
+    {
+      "text": "Người là giấc mơ phiêu bồng",
+      "is_chorus": false,
+      "start": 176.39,
+      "end": 178.99,
+      "matched": true
+    },
+    {
+      "text": "Lặng lẽ như là gió đông",
+      "is_chorus": false,
+      "start": 179.04,
+      "end": 182.03,
+      "matched": true
+    },
+    {
+      "text": "Đêm lạnh song song",
+      "is_chorus": false,
+      "start": 182.08,
+      "end": 184.8,
+      "matched": true
+    },
+    {
+      "text": "Giờ trời làm má em thêm hồng",
+      "is_chorus": false,
+      "start": 185.52,
+      "end": 190.27,
+      "matched": true
+    },
+    {
+      "text": "Một đời an yên anh thấy nhẹ lòng",
+      "is_chorus": false,
+      "start": 190.52,
+      "end": 194.53,
+      "matched": true
+    },
+    {
+      "text": "Trời ngăn tơ duyên chúng ta thành đôi",
+      "is_chorus": false,
+      "start": 196.7,
+      "end": 200.04,
+      "matched": true
+    },
+    {
+      "text": "Thiên lý ơi, em có thể ở lại đây không?",
+      "is_chorus": true,
+      "start": 209.94,
+      "end": 212.1,
+      "matched": true
+    },
+    {
+      "text": "Biết chăng ngoài trời mưa giông, nhiều cô đơn lắm em",
+      "is_chorus": true,
+      "start": 212.18,
+      "end": 213.84,
+      "matched": false
+    },
+    {
+      "text": "Thiên lý ơi, anh chỉ mong người bình yên thôi",
+      "is_chorus": true,
+      "start": 213.89,
+      "end": 215.19,
+      "matched": true
+    },
+    {
+      "text": "Nắm tay ghì chặt đôi môi, rồi ngồi giữa lưng đồi",
+      "is_chorus": true,
+      "start": 215.24,
+      "end": 219.2,
+      "matched": true
+    }
+  ],
+  "whisper_segments": [
+    {
+      "start": 23.66,
+      "end": 28.7,
+      "text": "Ngày hôm nay trời trong xanh, đẹp như tranh Mình cùng dạo vòng quanh, cả thế giới, đừng vội nhanh"
+    },
+    {
+      "start": 28.7,
+      "end": 33.42,
+      "text": "Một hành trình nhật ký yêu thương đời mình hát phú vơ về tình đầu em ơi"
+    },
+    {
+      "start": 34.3,
+      "end": 36.88,
+      "text": "Ngày hôm ấy là cô bé tôi đôi mươi"
+    },
+    {
+      "start": 36.88,
+      "end": 39.48,
+      "text": "Vậy mà giờ đã lên trường thanh hơn mặc phải cưới"
+    },
+    {
+      "start": 39.48,
+      "end": 43.62,
+      "text": "Trang điều gì dừng bước em tôi vì người mãi kiểu xa đẹp tuyệt vời"
+    },
+    {
+      "start": 44.42,
+      "end": 47.76,
+      "text": "Anh hứa vùng quê khu ngheo khó đó"
+    },
+    {
+      "start": 47.76,
+      "end": 51.54,
+      "text": "Có chăm điều khó muốn liền thành phố"
+    },
+    {
+      "start": 51.54,
+      "end": 55.16,
+      "text": "Nên phải cố sao cho bụng anh luôn nó"
+    },
+    {
+      "start": 55.16,
+      "end": 60.66,
+      "text": "Thế rồi gặp em, nhưng vụn vỡ đã lỡ đêm lại nhớ"
+    },
+    {
+      "start": 60.66,
+      "end": 64.98,
+      "text": "Nằm mơ gọi tên em"
+    },
+    {
+      "start": 66.8,
+      "end": 70.96,
+      "text": "Thiên lý ơi em có thể ở lại đây không?"
+    },
+    {
+      "start": 71.5,
+      "end": 75.84,
+      "text": "Biết chẳng ngoài trời mưa rong, nhiều cô đơn lắm em"
+    },
+    {
+      "start": 77.48,
+      "end": 81.76,
+      "text": "Thiên lý ơi anh chỉ mong người bình yên thôi"
+    },
+    {
+      "start": 81.76,
+      "end": 86.8,
+      "text": "Nắm tay ghi chặt đôi môi, rồi môi giữa lưng đôi"
+    },
+    {
+      "start": 86.8,
+      "end": 109.74,
+      "text": "O o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o o"
+    },
+    {
+      "start": 109.74,
+      "end": 111.82,
+      "text": "Em yêu ai? Em đang yêu thương ai?"
+    },
+    {
+      "start": 112.22,
+      "end": 114.82,
+      "text": "Hay em đang cố đơn chờ mạc giọt cho tương lai"
+    },
+    {
+      "start": 114.82,
+      "end": 117.5,
+      "text": "Sao không yêu ngày bây giờ, bán cho anh những ngay thơ"
+    },
+    {
+      "start": 117.5,
+      "end": 119.86,
+      "text": "Đêm nay có nằm mơ bơ, vơ như ké làm thơ"
+    },
+    {
+      "start": 119.86,
+      "end": 121.56,
+      "text": "Người mục mình đề rồi lại ngắn ngơ"
+    },
+    {
+      "start": 121.56,
+      "end": 124.34,
+      "text": "Người thì phải còn người ở lại mà lòng thí ngắn ngơ"
+    },
+    {
+      "start": 124.34,
+      "end": 127.26,
+      "text": "Cuộc trời nào mình thương mặt ngào rồi khét tay nắm tay"
+    },
+    {
+      "start": 127.26,
+      "end": 129.66,
+      "text": "Áo em khét bay như em lấy"
+    },
+    {
+      "start": 130.44,
+      "end": 133.7,
+      "text": "Anh hờ vùng quế khu ngào khó đó"
+    },
+    {
+      "start": 133.7,
+      "end": 137.46,
+      "text": "Có chăm điều khó, muốn lên thành phố"
+    },
+    {
+      "start": 137.46,
+      "end": 141.2,
+      "text": "Nên phải cố sao cho bụng anh muốn nò"
+    },
+    {
+      "start": 141.2,
+      "end": 144.62,
+      "text": "Thế rồi gặp em, nhưng vụng vỡ đa"
+    },
+    {
+      "start": 144.62,
+      "end": 148.0,
+      "text": "Lớc đêm lại nhớ, nằm mơ"
+    },
+    {
+      "start": 148.82,
+      "end": 151.0,
+      "text": "Khỏi tên em"
+    },
+    {
+      "start": 152.0,
+      "end": 154.36,
+      "text": "Mấy cô đơn mơ, Thịnh Ly ơi"
+    },
+    {
+      "start": 154.36,
+      "end": 157.04,
+      "text": "Em có thể ở lại đây không?"
+    },
+    {
+      "start": 157.74,
+      "end": 159.68,
+      "text": "Biết chẳng ngoài trời mưa rồng"
+    },
+    {
+      "start": 159.68,
+      "end": 162.36,
+      "text": "Nhiều cô đơn làm em"
+    },
+    {
+      "start": 163.66,
+      "end": 167.86,
+      "text": "Thịnh Ly ơi, anh chỉ mong người bình yên thôi"
+    },
+    {
+      "start": 168.4,
+      "end": 170.52,
+      "text": "Nắng tay ghi chặt đôi môi"
+    },
+    {
+      "start": 170.52,
+      "end": 172.88,
+      "text": "Rồi ngồi giữa lưng đôi"
+    },
+    {
+      "start": 176.52,
+      "end": 179.04,
+      "text": "Người là giấc mơ phiêu bầu"
+    },
+    {
+      "start": 179.04,
+      "end": 182.08,
+      "text": "Lặng lẽ như là do đông"
+    },
+    {
+      "start": 182.08,
+      "end": 184.62,
+      "text": "Đêm lạnh xong xong"
+    },
+    {
+      "start": 185.52,
+      "end": 190.0,
+      "text": "Giữa trời làm má em thêm hầu"
+    },
+    {
+      "start": 190.52,
+      "end": 194.78,
+      "text": "Một đời an nghiên anh thấy nhé lâu"
+    },
+    {
+      "start": 196.7,
+      "end": 199.86,
+      "text": "Trời ngàn thờ duyên chúng ta thành đôi"
+    },
+    {
+      "start": 209.94,
+      "end": 214.14,
+      "text": "Thiên lý ai, anh chỉ mong người bình yên thôi"
+    },
+    {
+      "start": 214.14,
+      "end": 219.02,
+      "text": "Nắng tay ghi chặt đôi môi, rồi ngôi giữa lưng đôi"
+    },
+    {
+      "start": 243.38,
+      "end": 244.78,
+      "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+    }
+  ]
+}
