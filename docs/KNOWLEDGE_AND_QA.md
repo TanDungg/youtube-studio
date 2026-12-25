@@ -127,3 +127,34 @@ Chuẩn thẩm mỹ mới được chốt sau 4 chỉnh sửa trực tiếp củ
   - *Pip & An:* Không lời thoại (`bgm.wav`, `sfx.wav`, `mix.wav`).
   - *Góc Phố Kỳ Lạ:* Piper offline `minhquang.onnx`.
   - *Snack Trouble:* 4 giọng `edge-tts` duy nhất — `jax`: `en-US-GuyNeural`, `bruno`: `en-US-AndrewNeural`, `maya`: `en-US-EmmaNeural`, `marco`: `en-US-RogerNeural` (cấm `Multilingual`).
+
+---
+
+## 8. Cập Nhật Thực Chiến Mới Nhất (Tháng 12/2026 — Handoff Sang Máy Mới)
+
+### A. Kênh 5 — Bình Luận Nhanh (`Short-Remix-Lab/`, `@binhluannhanh60s`, ID `UCl1TS7aoY-SQnM0LSlDMJwA`)
+- **Định dạng chuẩn:** Shorts dọc `1080×1920`, `30fps`, `h264 bt709 yuv420p`, AAC `48kHz` Stereo **`-15 LUFS`**, lịch đăng **2 ngày đăng – nghỉ 1 ngày** khung **`19:00 VN` (`12:00 UTC`)**.
+- **Quy chuẩn hình ảnh & âm thanh:**
+  - Nền mờ tối (`gblur=sigma=32`) + khung `16:9` gốc ở giữa viền vàng/cyan (crop khéo bỏ ticker social nếu nguồn có overlay dưới đáy).
+  - Giọng đọc tiếng Việt offline **Piper (`minhquang.onnx`, `length_scale=0.86`)**, viết phiên âm Việt trong `tts_text` (tránh để tên tiếng Anh thô cho Piper đọc ngọng) nhưng hiển thị tên tiếng Anh chuẩn **IN HOA** trong phụ đề (`Anton 88–94px`, nhảy màu vàng từng chữ căn bằng `faster-whisper`) + tiêu đề Hook `PaytoneOne`.
+  - Phối beat Trap/Survival tự sinh (`scipy`/`numpy`), **Beat-Stop** ở các đoạn giữ `100%` tiếng gốc hài/la hét + **Beat-Drop** (`boom.wav`) ngay cao trào.
+  - Ảnh bìa dọc `1080×1920` (`Thumbnail_YT.jpg`): Bố cục split-screen 2 tầng cận mặt biểu cảm + hành động + chữ 3D nghiêng `PaytoneOne` nổi khối (không làm nền tối nhàm chán, không đánh số tập).
+- **Tải video nguồn bằng `yt-dlp` trên Windows:** Luôn dùng **`python -m yt_dlp --js-runtimes "node:C:\Program Files\nodejs\node.exe"`** (tải full `720p` mp4 rồi cắt cục bộ bằng FFmpeg; tránh dùng bản `yt-dlp.exe` cũ bị lỗi `HTTP 403` và tránh `--download-sections` gây treo DASH).
+
+### B. Bài Học Analytics Thực Tế & Chống Flop Khi Lên Lịch
+- **`Snack Trouble` (`100K+` views, `90` sub):** Số liệu 31 video chứng minh **11/11 video đạt `2.1K – 27.1K` views đều chỉ dài `18s – 27s`**, còn toàn bộ loạt `31s – 33s` mới đều dừng ở vòng test `~850 – 1,300` views. **Hướng tối ưu:** rút các tập mới về gọn **`18s – 23s`**, vào thẳng cú troll ngay giây `0.5`.
+- **Chống check bot cho kênh mới `0` sub (`Pip & An`, `Góc Phố Kỳ Lạ`, `Bình Luận Nhanh`):**
+  - Lịch hẹn công chiếu `2 ngày đăng – nghỉ 1 ngày` hoàn toàn bình thường, **nhưng KHÔNG đẩy nhồi `5–10` video cùng lúc qua API** lên kênh mới `0` sub (dễ đụng `uploadLimitExceeded` và bị giữ 0 impression). Mỗi lần chỉ upload tối đa `1–2` video gần nhất kết hợp lướt/tương tác thật trên trình duyệt.
+  - Với `Pip & An` (`39.1%` retention trên `43s`) & `Góc Phố Kỳ Lạ` (`60–63s`): tạm dừng làm dài, chỉ làm tiếp nếu rút gọn `18–24s` kèm biến cố mạnh ngay giây đầu.
+
+### C. Nâng Cấp Quy Chuẩn Kênh 4 — Nấmm Music (`SangTacNhac/`) & Suno AI + DistroKid
+- **Sóng nhạc TikTok `9:16` Mẫu 3 (từ Ngày 6–7):** Chuyển sang **40 cột LED Dot-Matrix vàng champagne + chấm Peak-Hold trắng băng có trọng lực rơi** đặt trên nền tối dưới chân nhân vật (script mẫu mới nhất: `SangTacNhac/giam_anh_trong_mua_mua/build_tiktok_giam_anh.py`).
+- **Tiến độ TikTok `@namm2306`:** Đã lên lịch đủ **Ngày 1/30 → Ngày 7/30** (`19/12 → 25/12/2026`, khung `10:00 SA VN`), mới nhất là *Giam Anh Trong Mùa Mưa* (Lời Việt *《跳楼机》*, Video ID `7723037061699161362`).
+- **Kỹ thuật viết lời & khóa Suno chống ngắt beat sai / chống nhảy giọng gió:**
+  1. **Bắt buộc chia lưới chẵn 4 dòng/khổ (`9–10` âm tiết/dòng đều nhau)** + thẻ cấu trúc ngắn (`[Pre-Chorus]`, `[Break]`, `[Chorus]`) + `Weirdness: 15%–20%`, `Style Influence: 85%` → Suno ngắt Break và bung Drop đúng chữ đầu tiên của Chorus.
+  2. **Khóa giọng chống nhảy falsetto:** Luôn giữ cụm **`solid natural chest voice, direct upfront clean vocal mix with zero breathiness`** (tuyệt đối không bỏ `solid` / `zero breathiness` hay thay bằng từ mềm như `silky, velvety, gentle`, không để `deep baritone` dễ ra giọng khàn đục, và **bỏ dấu `?` ở cuối câu hát** để tránh Suno tự hất cao độ lên giọng gió).
+  3. **Không kéo pitch bằng DSP (`rubberband`) lên file mix hoàn chỉnh** để hạ giọng (làm giả màu nhạc cụ & giọng); luôn gen trực tiếp đúng tone trên Suno (hoặc dùng Cover với `Audio Influence ~70%`).
+- **Phát hành nhạc qua DistroKid:**
+  - Gói khuyên dùng: **Musician Plus (`$44.99/năm`)** để chủ động chọn ngày/giờ phát hành, Synced Lyrics và `2` nghệ danh.
+  - Chuẩn file: Audio **WAV 16-bit / 44.1 kHz** (hoặc FLAC, xuất từ tài khoản **Suno Pro/Premier trả phí** mới có quyền thương mại), ảnh bìa **`.jpg` RGB vuông `3000×3000px`** (cấm link, QR, `@handle`, logo nền tảng).
+  - **Cảnh báo bản quyền:** **KHÔNG mua gói `YouTube Content ID`** cho nhạc AI thuần túy (dễ đánh nhầm bản quyền/khóa tài khoản) và **KHÔNG đưa nhạc Hoa dịch lời Việt** (tác phẩm phái sinh chưa xin phép chuyển lời) lên DistroKid — chỉ phát hành các bài tự sáng tác gốc 100%. Rút tiền qua PayPal/Tipalti cần điền mẫu thuế **`W-8BEN`** (lượt nghe từ Mỹ khấu trừ `30%` do VN–Mỹ chưa có hiệp định thuế có hiệu lực).

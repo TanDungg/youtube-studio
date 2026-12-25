@@ -1,54 +1,53 @@
-# Chẳng Cần Nói Chia Tay — Sáng tác: Nấmm
+# Chẳng Cần Nói Chia Tay (Remix / Cover Master) — Sáng tác: Nấmm
 
-## 3 thay đổi lớn (Phong cách trẻ Gen Z + trị lỗi hát nhanh ở Pre-Chorus)
-1. **Đổi hẳn thể loại trẻ trung hơn:** Từ Pop Ballad dàn dây cổ điển → **Vietnamese Indie Pop / Dreamy Modern Sad Pop (`78 BPM`)** (màu GREY D × Chillies × Kai Đinh: Rhodes electric piano, clean reverb electric guitar, trống indie nhẹ gọn, warm bass và synth pad êm).
-2. **Rút ngắn tối đa độ dài câu để hết hát nhanh:**
-   - `Verse 1 & 2`: chỉ **5–6 âm tiết/câu** (bằng một nửa bản cũ).
-   - `Pre-Chorus`: chỉ **4–5 âm tiết/câu** kèm dấu ngắt `...` → Suno bắt buộc giãn hơi hát chậm, không thể bắn chữ nhanh.
-   - `Chorus`: **5–7 âm tiết/câu**, dễ nhớ, dễ viral TikTok.
-3. **Ngôn từ trẻ, hiện đại, sạch chữ sáo/cổ:** Bỏ hoàn toàn từ văn vở cũ (*ân cần, ngỏ lời, mái hiên, lá thu, màu hoa trên áo*), thay bằng hình ảnh gần gũi đời thật (*áo khoác quên góc cửa, tai nghe, ảnh cũ trong máy chưa xóa, thôi hỏi thăm...*). Khóa 1 tone + kết thúc toàn bộ câu bằng thanh **ngang / huyền** êm, tránh vọt giọng gió.
+## Mục tiêu bản Remix / Cover
+- **Giữ trọn điểm ăn tiền của bản demo `03:37`:** Nhịp chill-nhanh cuốn tai (`~84 BPM`), mở đầu clean guitar + Rhodes sang trẻ kiểu *GREY D × Chillies*, giọng Nam sáng trong quãng trung chắc tiếng, giai điệu Chorus bắt tai dễ replay.
+- **Nâng cấp đúng 2 điểm để đạt `9.5/10`:**
+  1. **Phá thế phẳng ở `[Bridge]`:** Bỏ kiểu rút trống nhỏ nhẹ; đổi sang **4 câu dài hơi hơn + build-up trống snare/tom dồn + electric guitar lead bay + synth pad dày + bè hòa âm** rồi đập fill mạnh nổ thẳng vào `Final Chorus`.
+  2. **Đẩy lực `[Final Chorus]`:** Thêm bè hòa âm ấm, câu guitar đối âm bay và trống indie dày hơn — bùng năng lượng **mà vẫn khóa chặt 1 tone**, không nhảy key hay vỡ giọng gió.
 
 ---
 
-## Style of Music (Suno AI — Indie Sad Pop trẻ trung, 78 BPM, 1 Tone Chắc)
+## Style of Music (Copy vào ô Style khi Cover / Remix trên Suno)
 ```text
-Vietnamese Indie Pop, Youthful Dreamy Modern Sad Pop, Steady 78 BPM, consistent warm minor key progression with no key change, Bright Clear Youthful Male Vocal, warm solid mid-range chest voice, relaxed unhurried melodic phrasing with generous breathing pauses, straight clean notes with firm grounded phrase endings, dry upfront studio vocal mix, warm Rhodes electric piano, clean reverb electric guitar arpeggio, warm melodic bass, light crisp indie pop drums, airy soft warm synth pad in chorus, catchy bittersweet melody, clear natural Vietnamese pronunciation
+Vietnamese Indie Pop, Youthful Dreamy Chill Sad Pop, Mid-tempo groovy 84 BPM, consistent warm key progression with no key change, Bright Clear Youthful Male Vocal, warm solid mid-range chest voice, smooth slightly bouncy chill phrasing, straight clean notes with firm grounded phrase endings, dry upfront studio vocal mix, sparkling clean reverb electric guitar riff, warm Rhodes electric piano, deep melodic electric bass, tight crisp indie pop drums, airy warm synth pad swelling in chorus, powerful rising emotional bridge build-up with soaring guitar lead and layered vocal harmonies into full energetic final chorus, catchy bittersweet melody, clear natural Vietnamese pronunciation
 ```
 
-## Exclude Styles
+## Exclude Styles (Copy vào ô Exclude Styles)
 ```text
-key change, modulation, sudden pitch jump, fast tempo, rushed vocals, rapid-fire singing, fast phrasing, talk-singing, rap, flat chorus, breathy vocals, airy vocals, whispery singing, sobbing, falsetto, falsetto flips, head voice, voice breaks, high pitch scoops, airy endings, screaming, overly high-pitched notes, deep baritone, dark raspy bass voice, heavy R&B runs, heavy orchestral drama, bolero, heavy reverb, autotune, EDM, trap
+flat bridge, quiet whispery bridge, stripped-down bridge, key change, modulation, sudden pitch jump, rushed vocals, rapid-fire singing, talk-singing, rap, flat chorus, breathy vocals, airy vocals, whispery singing, sobbing, falsetto, falsetto flips, head voice, voice breaks, high pitch scoops, airy endings, screaming, overly high-pitched notes, deep baritone, dark raspy bass voice, heavy R&B runs, heavy orchestral drama, bolero, heavy reverb, autotune, EDM, trap
 ```
 
-## Cài đặt Suno
+## Cài đặt Suno Remix / Cover khuyên dùng
 - **Vocal Gender:** `Male`
-- **Weirdness:** `20% – 25%`
-- **Style Influence:** `80% – 85%`
+- **Audio Influence:** **`65% – 75%`** *(đủ cao để giữ đúng giai điệu & chất chill của bản `03:37`, đủ mở để Suno biến đổi Bridge bùng nổ rõ rệt)*
+- **Weirdness:** **`20% – 25%`**
+- **Style Influence:** **`80% – 85%`**
 
 ---
 
-## Lyrics hoàn chỉnh (Copy thẳng vào Suno)
+## Lyrics hoàn chỉnh (Copy thẳng vào Suno Remix / Cover)
 
 ```text
 [Intro]
-[Steady relaxed 78 BPM, clean reverb Electric Guitar and warm Rhodes Electric Piano, dreamy youthful sad indie pop mood]
+[Mid-tempo chill 84 BPM, sparkling clean reverb Electric Guitar riff, warm Rhodes Electric Piano, tight groovy indie pop drums, dreamy youthful sad pop vibe]
 
 [Verse 1]
-[Warm Rhodes and sparse clean Electric Guitar, Bright Clear Youthful Male Vocal, solid mid-range chest voice, relaxed unhurried phrasing, plenty of space between lines]
+[Warm Rhodes, sparse clean Electric Guitar and smooth light groove, Bright Clear Youthful Male Vocal, warm solid mid-range chest voice, relaxed bouncy chill phrasing]
 Chiếc áo khoác em quên
 Vẫn treo bên góc cửa
 Bài hát em hay nghe
 Anh chẳng dám mở nữa
 
 [Pre-Chorus]
-[Soft warm bass and light steady pulse enter, very slow stretched vocal phrasing with gentle pauses, solid mid-range chest voice, smooth grounded endings]
+[Warm melodic bass and subtle groove lift smoothly, unhurried stretched phrasing with gentle breathing space, solid mid-range chest voice, firm grounded endings]
 Trời xanh đến thế...
 Mà lòng chẳng yên đâu
 Người vừa quay đi...
 Sao anh nhớ thật lâu
 
 [Chorus]
-[Warm Indie Pop Drum Groove, Rhodes Electric Piano, clean reverb Electric Guitar, warm bass, airy soft synth pad, Bright Clear Youthful Male Vocal in full solid chest voice, catchy memorable melancholic melody, firm grounded endings]
+[Full Groovy Indie Pop Band, warm Rhodes, sparkling reverb Electric Guitar, tight crisp drums, warm bass, airy synth pad, Bright Clear Youthful Male Vocal in full solid chest voice, catchy memorable bittersweet melody, firm grounded endings]
 Hóa ra mình lạc nhau
 Chẳng cần ai nói câu chia tay
 Chỉ cần thôi hỏi thăm
@@ -60,24 +59,24 @@ Ai ngờ khi đêm về
 Vẫn nhớ nguyên nụ cười hôm nào
 
 [Instrumental Interlude]
-[Catchy melodic clean reverb Electric Guitar riff over warm Rhodes chords, steady relaxed 78 BPM]
+[Silky melodic clean reverb Electric Guitar solo over warm Rhodes chords and tight 84 BPM chill groove]
 
 [Verse 2]
-[Rhodes, clean Electric Guitar and soft steady rimshot groove, relaxed unhurried Youthful Male Vocal in solid mid-range chest voice]
+[Warm Rhodes, clean Electric Guitar and steady crisp rimshot groove, relaxed Youthful Male Vocal in solid mid-range chest voice]
 Ảnh cũ vẫn trong máy
 Anh chưa nỡ xóa đâu
 Thấy em vui nơi khác
 Lòng mừng... mà hơi đau
 
 [Pre-Chorus]
-[Soft warm bass and light steady pulse enter, very slow stretched vocal phrasing with gentle pauses, solid mid-range chest voice, smooth grounded endings]
+[Warm melodic bass and subtle groove lift smoothly, unhurried stretched phrasing with gentle breathing space, solid mid-range chest voice, firm grounded endings]
 Màn hình vẫn sáng...
 Chẳng còn thấy tin ai
 Viết rồi lại xóa...
 Gửi hết cho ngày mai
 
 [Chorus]
-[Warm Indie Pop Drum Groove, Rhodes Electric Piano, clean reverb Electric Guitar, warm bass, airy soft synth pad, Bright Clear Youthful Male Vocal in full solid chest voice, catchy memorable melancholic melody, firm grounded endings]
+[Full Groovy Indie Pop Band, warm Rhodes, sparkling reverb Electric Guitar, tight crisp drums, warm bass, airy synth pad, Bright Clear Youthful Male Vocal in full solid chest voice, catchy memorable bittersweet melody, firm grounded endings]
 Hóa ra mình lạc nhau
 Chẳng cần ai nói câu chia tay
 Chỉ cần thôi hỏi thăm
@@ -89,16 +88,16 @@ Ai ngờ khi đêm về
 Vẫn nhớ nguyên nụ cười hôm nào
 
 [Bridge]
-[Drums soften away, clean reverb Electric Guitar and warm Rhodes chords, sincere clear Male Vocal in firm solid mid-range chest voice, slow unhurried phrasing]
-Nếu sau này gặp lại
-Giữa hàng trăm người qua
-Mình chẳng cần gọi tên
-Chỉ khẽ chào... rồi xa
+[SOARING EMOTIONAL BUILD-UP, rising punchy snare and rolling tom drums, swelling loud warm synth pad, soaring reverb Electric Guitar lead, rich layered backing vocal harmonies, Bright Clear Youthful Male Vocal projecting with powerful full solid chest voice, intense heartfelt phrasing, firm grounded ending]
+Nếu sau này gặp lại giữa trăm người qua
+Mình chẳng cần gọi tên, chỉ khẽ chào rồi xa
+Dẫu tim anh còn nhớ... một người từng rất thương
+Chúc em luôn bình yên... trên những chặng đường
 
-[Soft Indie Drum Fill and Warm Synth Pad Swell]
+[Big energetic indie drum fill crashing straight into Final Chorus]
 
 [Final Chorus]
-[Full Warm Indie Pop Band, Rhodes Electric Piano, clean reverb Electric Guitar, airy warm synth pad, clean warm backing harmonies, Bright Clear Youthful Male Vocal in confident full chest voice, firm grounded endings]
+[FULL PEAK INDIE POP BAND, punchier drums, soaring Electric Guitar counter-melody, lush warm synth pad, rich layered backing vocal harmonies, Bright Clear Youthful Male Vocal projecting confidently in full solid chest voice, firm grounded phrase endings]
 Hóa ra mình lạc nhau
 Chẳng cần ai nói câu chia tay
 Chỉ cần thôi hỏi thăm
@@ -110,6 +109,6 @@ Ai ngờ khi đêm về
 Vẫn nhớ nguyên nụ cười hôm nào
 
 [Outro]
-[Instrumental Only, keep steady 78 BPM, clean reverb Electric Guitar and warm Rhodes resolve smoothly to final warm minor chord]
+[Instrumental Only, keep steady chill 84 BPM, clean reverb Electric Guitar melody and warm Rhodes Electric Piano resolve smoothly to final warm chord]
 [End]
 ```

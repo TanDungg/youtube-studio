@@ -72,3 +72,11 @@ Voxel-Studio/Snack-Trouble/episodes/*/output/*ContactSheet.jpg
 Voxel-Studio/Snack-Trouble/episodes/*/output/preview-sheet.jpg
 Voxel-Studio/Snack-Trouble/episodes/*/output/frame*.jpg
 Voxel-Studio/Snack-Trouble/episodes/*/output/frame*.png
+
+# Short-Remix-Lab (Kênh 5) temporary working clips & sheets
+Short-Remix-Lab/*/work/
+Short-Remix-Lab/*/clips/
+Short-Remix-Lab/*/preview-sheet.jpg
+
+# SangTacNhac temporary intermediates
+SangTacNhac/**/_tmp_*
